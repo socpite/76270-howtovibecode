@@ -1,0 +1,53 @@
+site_name: How to Vibe Code Like a Pro
+site_description: A beginner-friendly manual for building software with AI — build a Study Task Tracker step by step.
+site_author: Hussain, Yousef, and Minh
+
+theme:
+  name: material
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+  features:
+    - navigation.instant
+    - navigation.tracking
+    - navigation.top
+    - navigation.footer
+    - content.code.copy
+    - toc.follow
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - attr_list
+  - md_in_html
+  - toc:
+      permalink: true
+
+nav:
+  - Home: index.md
+  - Materials & Setup: materials.md
+  - Safety & Disclaimer: disclaimer.md
+  - "Part 1: Before You Start": part1.md
+  - "Part 2: Planning Your Project": part2.md
+  - "Part 3: Building the Application": part3.md
+  - "Part 4: Debugging": part4.md
+  - "Part 5: Improve the Project": part5.md
+  - "Part 6: Deploy Your Website": part6.md
+  - Final Checklist: checklist.md

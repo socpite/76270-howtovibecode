@@ -1,0 +1,7 @@
+# mkdocs build output
+/site/
+
+# python venv
+/.venv/
+__pycache__/
+*.pyc
