@@ -1,6 +1,7 @@
 site_name: How to Vibe Code Like a Pro
 site_description: A beginner-friendly manual for building software with AI — build a Study Task Tracker step by step.
 site_author: Hussain, Yousef, and Minh
+site_url: https://socpite.github.io/76270-howtovibecode/
 
 theme:
   name: material
