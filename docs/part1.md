@@ -89,19 +89,36 @@ Install Node.js from [nodejs.org](https://nodejs.org). Choose the **LTS** versio
 because it is the safest option for beginners. Then open Cursor and sign in using
 your preferred AI provider.
 
+![Node.js download page with the Get Node.js button highlighted](images/node-download.png){ loading=lazy }
+
 #### Verify your installation
 
 Create a new folder called `study-task-tracker`. Open this folder in Cursor and
-ask the AI:
+select it as your workspace.
+
+![Selecting the workspace in Cursor](images/cursor-select-workspace.png){ loading=lazy }
+
+In the chat panel, ask the AI:
 
 !!! quote "Prompt"
     Create a simple HTML page that displays Hello World.
 
-Run the project and check if the page opens correctly.
+![Typing the Hello World prompt in Cursor with the study-task-tracker workspace selected](images/cursor-hello-world-prompt.png){ loading=lazy }
+
+Cursor creates the `index.html` file and tells you how to open it.
+
+![Cursor's response after creating index.html, showing how to open the page](images/cursor-hello-world-response.png){ loading=lazy }
+
+Follow the AI instructions to see the website. If it does not have any instructions, prompt it to do so:
+
+!!! quote "Prompt"
+    How do I see the website
 
 ### Expected Result
 
 You should see a webpage that displays **Hello World**.
+
+![Browser showing the Hello World page](images/hello-world-page.png){ loading=lazy }
 
 ### Troubleshooting
 
