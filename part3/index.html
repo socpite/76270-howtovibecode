@@ -1317,13 +1317,15 @@
 <p>Create the basic project structure.</p>
 <h3 id="why-this-matters">Why This Matters<a class="headerlink" href="#why-this-matters" title="Permanent link">&para;</a></h3>
 <p>A clear project structure keeps your files organized and makes it easier for the
-AI to help you.</p>
+AI to edit the correct file. For this beginner project, use plain HTML, CSS, and
+JavaScript instead of adding a framework.</p>
 <h3 id="instructions">Instructions<a class="headerlink" href="#instructions" title="Permanent link">&para;</a></h3>
 <p>Ask the AI:</p>
 <div class="admonition quote">
 <p class="admonition-title">Prompt</p>
 <p>Create the initial files for a Study Task Tracker using HTML, CSS, and
-JavaScript. Use three files: index.html, style.css, and script.js.</p>
+JavaScript. Use exactly three files: index.html, style.css, and script.js.
+Add a simple page heading, but do not build the task features yet.</p>
 </div>
 <p>Before accepting the changes, review the files and check that the AI created:</p>
 <ul>
@@ -1331,12 +1333,19 @@ JavaScript. Use three files: index.html, style.css, and script.js.</p>
 <li><code>style.css</code></li>
 <li><code>script.js</code></li>
 </ul>
+<p>Open <code>index.html</code> and confirm that it links to <code>style.css</code> and <code>script.js</code>.
+Reject any unrelated framework or extra package unless you asked for it.</p>
 <h3 id="expected-result">Expected Result<a class="headerlink" href="#expected-result" title="Permanent link">&para;</a></h3>
-<p>Your project folder should contain the basic files needed for the app.</p>
+<p>Your project folder should contain the three required files, and the page should
+open in the browser without an error.</p>
 <h3 id="troubleshooting">Troubleshooting<a class="headerlink" href="#troubleshooting" title="Permanent link">&para;</a></h3>
 <ul>
-<li>If a file is missing, ask the AI to create only that file.</li>
-<li>If the app does not open, ask the AI to check the file links.</li>
+<li>If a file is missing, ask the AI to create only that file. Example: "Create
+  only <code>style.css</code> and do not change the other files."</li>
+<li>If the design does not appear, check that <code>index.html</code> contains a link to
+  <code>style.css</code>.</li>
+<li>If the buttons later do not work, check that <code>index.html</code> loads <code>script.js</code>
+  near the end of the body or uses the <code>defer</code> attribute.</li>
 </ul>
 <hr />
 <h2 id="step-6-build-one-feature-at-a-time">Step 6: Build One Feature at a Time<a class="headerlink" href="#step-6-build-one-feature-at-a-time" title="Permanent link">&para;</a></h2>
@@ -1346,35 +1355,43 @@ JavaScript. Use three files: index.html, style.css, and script.js.</p>
 <p>Building one feature at a time makes errors easier to find. If you build
 everything at once, it becomes harder to know what caused a problem.</p>
 <h3 id="instructions_1">Instructions<a class="headerlink" href="#instructions_1" title="Permanent link">&para;</a></h3>
-<p>Start with the task input feature. Ask the AI:</p>
+<p>Follow the sequence below. Do not move to the next prompt until the current
+feature works.</p>
+<p><strong>Feature 1: Add tasks</strong></p>
 <div class="admonition quote">
 <p class="admonition-title">Prompt</p>
-<p>Add an input box and a button so the user can type a study task and add it to
-a list.</p>
+<p>Add an input box and an Add Task button so the user can type a study task and
+add it to a list. Change only the files required for this feature.</p>
 </div>
-<p>After that works, ask:</p>
+<p><strong>Feature 2: Complete tasks</strong></p>
 <div class="admonition quote">
 <p class="admonition-title">Prompt</p>
-<p>Add a feature that lets the user mark a task as complete.</p>
+<p>Add a feature that lets the user mark a task as complete. Keep the existing
+add-task feature working.</p>
 </div>
-<p>Then ask:</p>
+<p><strong>Feature 3: Delete tasks</strong></p>
 <div class="admonition quote">
 <p class="admonition-title">Prompt</p>
-<p>Add a delete button for each task.</p>
+<p>Add a Delete button for each task. Delete only the selected task. Keep the
+other features unchanged.</p>
 </div>
-<p>Then ask:</p>
+<p><strong>Feature 4: Save tasks</strong></p>
 <div class="admonition quote">
 <p class="admonition-title">Prompt</p>
-<p>Save the tasks in the browser using localStorage.</p>
+<p>Save the tasks in the browser using localStorage. Load the saved tasks when
+the page opens so they remain after a refresh.</p>
 </div>
 <h3 id="expected-result_1">Expected Result<a class="headerlink" href="#expected-result_1" title="Permanent link">&para;</a></h3>
-<p>Each feature should work before you move to the next one.</p>
+<p>Each feature should work before you move to the next one. At the end of this step,
+tasks should be addable, completable, deletable, and saved after a refresh.</p>
 <h3 id="troubleshooting_1">Troubleshooting<a class="headerlink" href="#troubleshooting_1" title="Permanent link">&para;</a></h3>
 <ul>
-<li>If the AI changes unrelated parts of the project, ask it to only edit the needed
-  file.</li>
-<li>If the AI forgets earlier requirements, remind it of the project goal and
-  current features.</li>
+<li>If the AI changes unrelated parts of the project, reject the change and ask it
+  to edit only the file or feature you named.</li>
+<li>If the AI forgets earlier requirements, briefly restate the current working
+  features and the single new feature you want.</li>
+<li>If a new feature breaks an older feature, return to the last working Git commit
+  and try a smaller prompt.</li>
 </ul>
 <hr />
 <h2 id="step-7-review-ai-changes">Step 7: Review AI Changes<a class="headerlink" href="#step-7-review-ai-changes" title="Permanent link">&para;</a></h2>
@@ -1413,22 +1430,29 @@ accept it.</p>
 <p>Testing helps you catch problems early. It is easier to fix one small issue than
 many issues at the end.</p>
 <h3 id="instructions_3">Instructions<a class="headerlink" href="#instructions_3" title="Permanent link">&para;</a></h3>
-<p>Open your project in the browser. Test each feature:</p>
+<p>Open your project in the browser and test the newest feature. Then repeat the
+main actions:</p>
 <ul>
 <li>Add a task</li>
 <li>Mark a task as complete</li>
 <li>Delete a task</li>
 <li>Refresh the page</li>
-<li>Check if tasks are still saved</li>
+<li>Confirm that saved tasks remain</li>
+<li>Resize the browser to check a smaller screen</li>
 </ul>
-<p>If there is an error, open Developer Tools and check the Console.</p>
+<p>When something does not work, open the browser Developer Tools and check the
+Console. Copy the complete error message, including the file name and line
+number.</p>
 <h3 id="expected-result_3">Expected Result<a class="headerlink" href="#expected-result_3" title="Permanent link">&para;</a></h3>
-<p>The newest feature should work correctly before you continue.</p>
+<p>The newest feature should work correctly, and the previously completed features
+should still work.</p>
 <h3 id="troubleshooting_3">Troubleshooting<a class="headerlink" href="#troubleshooting_3" title="Permanent link">&para;</a></h3>
 <ul>
-<li>If the page is blank, check the Console for errors.</li>
-<li>If tasks do not save, ask the AI to review the localStorage code.</li>
-<li>If a button does not work, check that JavaScript is connected correctly.</li>
+<li>If the page is blank, check the Console for the first error.</li>
+<li>If tasks do not save, ask the AI to review only the localStorage save and load
+  functions.</li>
+<li>If a button does not work, confirm that the JavaScript file is connected and
+  that the button ID matches the JavaScript selector.</li>
 </ul>
 <hr />
 <h2 id="step-9-save-progress-with-git">Step 9: Save Progress with Git<a class="headerlink" href="#step-9-save-progress-with-git" title="Permanent link">&para;</a></h2>
@@ -1438,20 +1462,40 @@ many issues at the end.</p>
 <p>Git creates restore points. If something breaks later, you can go back to a
 working version.</p>
 <h3 id="instructions_4">Instructions<a class="headerlink" href="#instructions_4" title="Permanent link">&para;</a></h3>
-<p>After each feature works, save your progress using Git. Example commit messages:</p>
+<p>The first time you use Git in the project folder, open the terminal in Cursor and
+run these commands one at a time:</p>
+<div class="highlight"><pre><span></span><code>git<span class="w"> </span>init
+git<span class="w"> </span>status
+git<span class="w"> </span>add<span class="w"> </span>.
+git<span class="w"> </span>commit<span class="w"> </span>-m<span class="w"> </span><span class="s2">&quot;Create initial project&quot;</span>
+</code></pre></div>
+<p>After each new feature works, repeat the following process:</p>
+<ol>
+<li>Run <code>git status</code> and review the changed files.</li>
+<li>Run <code>git add .</code> to stage the files you intend to save.</li>
+<li>Run <code>git status</code> again and confirm that the correct files are staged.</li>
+<li>Run <code>git commit -m "Clear description of the feature"</code>.</li>
+<li>Run <code>git log --oneline</code> to confirm that the commit appears in the history.</li>
+</ol>
+<p>Useful commit messages include:</p>
 <ul>
 <li>Add basic page layout</li>
 <li>Add task input feature</li>
 <li>Add complete task feature</li>
 <li>Add delete task feature</li>
-<li>Add local storage saving</li>
+<li>Add localStorage saving</li>
 </ul>
 <h3 id="expected-result_4">Expected Result<a class="headerlink" href="#expected-result_4" title="Permanent link">&para;</a></h3>
-<p>You should have several saved versions of your project.</p>
+<p>You should have several small Git commits that represent working stages of the
+application.</p>
 <h3 id="troubleshooting_4">Troubleshooting<a class="headerlink" href="#troubleshooting_4" title="Permanent link">&para;</a></h3>
 <ul>
-<li>If you forgot to commit, commit your current working version now.</li>
-<li>If you committed the wrong files, ask the AI how to check Git status and fix it.</li>
+<li>If Git asks for your name and email, follow the displayed instructions to
+  configure <code>git config user.name</code> and <code>git config user.email</code>, then retry the
+  commit.</li>
+<li>If you forgot to commit, test the current version and create a commit now.</li>
+<li>If you staged the wrong file, run <code>git restore --staged &lt;filename&gt;</code> before
+  committing. Ask the AI to explain the command if you are unsure.</li>
 </ul>
 
 

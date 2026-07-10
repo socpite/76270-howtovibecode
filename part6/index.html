@@ -884,28 +884,30 @@
 <h3 id="goal">Goal<a class="headerlink" href="#goal" title="Permanent link">&para;</a></h3>
 <p>Check that the project is ready to publish.</p>
 <h3 id="why-this-matters">Why This Matters<a class="headerlink" href="#why-this-matters" title="Permanent link">&para;</a></h3>
-<p>Before sharing your app, you should make sure it works correctly and has no
-obvious errors.</p>
+<p>Deployment makes the project public. A final review prevents you from publishing a
+broken feature, missing file, or unfinished description.</p>
 <h3 id="instructions">Instructions<a class="headerlink" href="#instructions" title="Permanent link">&para;</a></h3>
-<p>Use this checklist:</p>
+<p>Complete this checklist before publishing:</p>
 <ul class="task-list">
 <li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> The app opens correctly</li>
 <li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> All buttons work</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Tasks can be added</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Tasks can be completed</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Tasks can be deleted</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Tasks are saved after refresh</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Tasks can be added, completed, and deleted</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Tasks remain after the page is refreshed</li>
 <li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> The design is readable</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> The app works on mobile</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> The app works on a mobile-sized screen</li>
 <li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> The code is saved in Git</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> The README file explains the project</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <code>git status</code> shows no unexpected changes</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> The repository includes a README that explains the project</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> No passwords, private keys, or personal information are stored in the files</li>
 </ul>
 <h3 id="expected-result">Expected Result<a class="headerlink" href="#expected-result" title="Permanent link">&para;</a></h3>
-<p>Your app should be ready to publish online.</p>
+<p>The project should pass the full testing checklist and be stored in a Git
+repository before you publish it.</p>
 <h3 id="troubleshooting">Troubleshooting<a class="headerlink" href="#troubleshooting" title="Permanent link">&para;</a></h3>
 <ul>
-<li>If something breaks, fix it before deployment.</li>
-<li>If you are unsure, ask the AI to review your project checklist.</li>
+<li>If something breaks, fix it and rerun the full checklist before deployment.</li>
+<li>If you are unsure whether the project is ready, ask the AI to review the
+  checklist only. Do not ask it to make broad changes at the last minute.</li>
 </ul>
 <hr />
 <h2 id="step-17-deploy">Step 17: Deploy<a class="headerlink" href="#step-17-deploy" title="Permanent link">&para;</a></h2>
@@ -918,35 +920,48 @@ finished project to share in a portfolio or class assignment.</p>
 <div class="tabbed-set tabbed-alternate" data-tabs="1:2"><input checked="checked" id="__tabbed_1_1" name="__tabbed_1" type="radio" /><input id="__tabbed_1_2" name="__tabbed_1" type="radio" /><div class="tabbed-labels"><label for="__tabbed_1_1">Option 1: GitHub Pages</label><label for="__tabbed_1_2">Option 2: Vercel</label></div>
 <div class="tabbed-content">
 <div class="tabbed-block">
-<p>Use GitHub Pages if your project only uses HTML, CSS, and JavaScript.</p>
+<p>Use GitHub Pages when the project uses only HTML, CSS, and JavaScript.</p>
 <ol>
-<li>Upload your project to GitHub.</li>
-<li>Open the repository settings.</li>
-<li>Go to <strong>Pages</strong>.</li>
-<li>Select the <code>main</code> branch.</li>
-<li>Save the settings.</li>
-<li>Wait for GitHub to create the website link.</li>
+<li>Create a new repository on <a href="https://github.com">github.com</a> and name it
+   <code>study-task-tracker</code>.</li>
+<li>Follow GitHub's instructions to connect the local project and push the
+   <code>main</code> branch.</li>
+<li>Open the repository <strong>Settings</strong>.</li>
+<li>Select <strong>Pages</strong>.</li>
+<li>Under <strong>Build and deployment</strong>, choose <strong>Deploy from a branch</strong>.</li>
+<li>Select the <code>main</code> branch and the root (<code>/</code>) folder, then save.</li>
+<li>Wait for GitHub to display the public website link.</li>
+<li>Open the public link and repeat the main feature tests.</li>
 </ol>
 </div>
 <div class="tabbed-block">
-<p>Use Vercel if your project has a more advanced setup.</p>
+<p>Use <a href="https://vercel.com">Vercel</a> when you want an alternative deployment
+service or when a later project uses a more advanced setup.</p>
 <ol>
-<li>Go to Vercel.</li>
-<li>Import your GitHub repository.</li>
-<li>Keep the default settings.</li>
-<li>Click <strong>Deploy</strong>.</li>
-<li>Open the live website link.</li>
+<li>Go to <a href="https://vercel.com">vercel.com</a> and sign in with your GitHub
+   account.</li>
+<li>Select <strong>Add New Project</strong> or <strong>New Project</strong>.</li>
+<li>Import the <code>study-task-tracker</code> repository.</li>
+<li>Keep the default settings for a plain HTML, CSS, and JavaScript project.</li>
+<li>Select <strong>Deploy</strong>.</li>
+<li>Open the public website link and repeat the main feature tests.</li>
 </ol>
 </div>
 </div>
 </div>
 <h3 id="expected-result_1">Expected Result<a class="headerlink" href="#expected-result_1" title="Permanent link">&para;</a></h3>
-<p>Your Study Task Tracker should be available online through a public link.</p>
+<p>Your Study Task Tracker should be available through a public link, and the public
+version should behave the same as the local version.</p>
 <h3 id="troubleshooting_1">Troubleshooting<a class="headerlink" href="#troubleshooting_1" title="Permanent link">&para;</a></h3>
 <ul>
-<li>If the page does not load, check that your main file is named <code>index.html</code>.</li>
-<li>If the design is missing, check that <code>style.css</code> is linked correctly.</li>
-<li>If the JavaScript does not work, check that <code>script.js</code> is linked correctly.</li>
+<li>If the page does not load, confirm that the main file is named <code>index.html</code> and
+  is located in the repository root.</li>
+<li>If the design is missing, confirm that the path to <code>style.css</code> matches the file
+  name and letter capitalization.</li>
+<li>If the JavaScript does not work, confirm that the path to <code>script.js</code> is correct
+  and check the browser Console on the public site.</li>
+<li>If GitHub Pages or Vercel shows an old version, confirm that the latest commit
+  was pushed and wait a few minutes before refreshing.</li>
 </ul>
 
 

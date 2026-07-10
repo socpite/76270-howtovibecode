@@ -1060,7 +1060,9 @@ Do not change the app's behavior.</p>
 <p>Ask the AI:</p>
 <div class="admonition quote">
 <p class="admonition-title">Prompt</p>
-<p>Create a simple testing checklist for my Study Task Tracker.</p>
+<p>Create a beginner-friendly manual testing checklist for my Study Task Tracker.
+Include adding, completing, deleting, saving after refresh, and mobile layout.
+Give each test an expected result.</p>
 </div>
 <p>Your checklist can include:</p>
 <ul>
@@ -1070,12 +1072,17 @@ Do not change the app's behavior.</p>
 <li>Are tasks saved after refreshing?</li>
 <li>Does the app work on a phone screen?</li>
 </ul>
+<p>Run every test and record <strong>Pass</strong> or <strong>Fix</strong>. When a test fails, fix that one
+problem and then repeat the full checklist.</p>
 <h3 id="expected-result_1">Expected Result<a class="headerlink" href="#expected-result_1" title="Permanent link">&para;</a></h3>
-<p>You should have a simple list of tests you can run manually.</p>
+<p>You should have a completed checklist showing that all required features work
+together.</p>
 <h3 id="troubleshooting_1">Troubleshooting<a class="headerlink" href="#troubleshooting_1" title="Permanent link">&para;</a></h3>
 <ul>
-<li>If a test fails, fix one problem at a time.</li>
-<li>If you do not understand the failure, ask the AI to explain it simply.</li>
+<li>If a test fails, reproduce the problem and record the exact steps.</li>
+<li>If you do not understand the failure, ask the AI to explain why the expected
+  result and actual result are different.</li>
+<li>After a fix, rerun the failed test and the earlier tests.</li>
 </ul>
 <hr />
 <h2 id="step-15-improve-the-user-experience">Step 15: Improve the User Experience<a class="headerlink" href="#step-15-improve-the-user-experience" title="Permanent link">&para;</a></h2>
@@ -1087,26 +1094,33 @@ understand what to do without confusion.</p>
 <h3 id="instructions_2">Instructions<a class="headerlink" href="#instructions_2" title="Permanent link">&para;</a></h3>
 <p>Review the app for:</p>
 <ul>
-<li>Clear buttons</li>
+<li>Clear button labels</li>
 <li>Easy-to-read text</li>
-<li>Good spacing</li>
-<li>Mobile layout</li>
+<li>Consistent spacing</li>
+<li>A mobile-friendly layout</li>
 <li>Visible completed tasks</li>
-<li>Simple colors</li>
-<li>Helpful empty message when there are no tasks</li>
+<li>Simple colors with good contrast</li>
+<li>A helpful empty message when there are no tasks</li>
+<li>Keyboard focus that is easy to see</li>
 </ul>
 <p>Ask the AI:</p>
 <div class="admonition quote">
 <p class="admonition-title">Prompt</p>
 <p>Suggest beginner-friendly user experience improvements for my Study Task
-Tracker.</p>
+Tracker. Keep the design simple, preserve all working features, and explain
+each improvement before changing the code.</p>
 </div>
 <h3 id="expected-result_2">Expected Result<a class="headerlink" href="#expected-result_2" title="Permanent link">&para;</a></h3>
-<p>The app should be easier to read, use, and understand.</p>
+<p>The app should be easy to understand, readable at different screen sizes, and
+simple to use without instructions.</p>
 <h3 id="troubleshooting_2">Troubleshooting<a class="headerlink" href="#troubleshooting_2" title="Permanent link">&para;</a></h3>
 <ul>
-<li>If the design becomes too complicated, ask the AI to keep it simple.</li>
-<li>If the app looks bad on mobile, ask the AI to improve the responsive layout.</li>
+<li>If the design becomes too complicated, ask the AI to remove decorative elements
+  and keep the layout simple.</li>
+<li>If the app looks bad on mobile, provide the approximate screen width and ask the
+  AI to adjust only the responsive CSS.</li>
+<li>If text is difficult to read, improve contrast and font size before adding more
+  design effects.</li>
 </ul>
 
 

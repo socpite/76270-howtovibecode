@@ -1050,22 +1050,39 @@ assistant.</p>
 <p>Before you can build your app, you need the correct tools. These tools will help
 you write code, ask AI for help, test your app, and save your work.</p>
 <h3 id="instructions_1">Instructions<a class="headerlink" href="#instructions_1" title="Permanent link">&para;</a></h3>
+<p>A correct setup prevents many beginner problems. Cursor gives you a code editor
+with AI features, Git saves versions of your work, GitHub stores the project
+online, and Node.js provides common development tools. For this simple HTML
+project you can open the file directly in a browser, but installing Node.js
+prepares your computer for later projects.</p>
 <h4 id="install-cursor">Install Cursor<a class="headerlink" href="#install-cursor" title="Permanent link">&para;</a></h4>
 <p>Install Cursor from <a href="https://cursor.com">cursor.com</a>. Cursor is a code editor with
-AI features built in.</p>
+AI features built in. Choose the download for your operating system, run the
+installer, and keep the default settings unless your instructor provides
+different directions.</p>
 <p><img alt="Cursor download page" loading="lazy" src="../images/cursor-download.png" /></p>
 <h4 id="install-git">Install Git<a class="headerlink" href="#install-git" title="Permanent link">&para;</a></h4>
 <p>Install Git from <a href="https://git-scm.com">git-scm.com</a>. Git helps you save versions
-of your project.</p>
+of your project. Use the recommended installer options.</p>
 <p><img alt="Git download page" loading="lazy" src="../images/git-download.png" /></p>
+<p>After installation, open a terminal and run:</p>
+<div class="highlight"><pre><span></span><code>git<span class="w"> </span>--version
+</code></pre></div>
+<p>A version number confirms that Git is installed.</p>
 <h4 id="create-a-github-account">Create a GitHub account<a class="headerlink" href="#create-a-github-account" title="Permanent link">&para;</a></h4>
 <p>Create a GitHub account at <a href="https://github.com">github.com</a>. GitHub lets you store
-your project online and publish it later.</p>
+your project online and publish it later. Verify your email address so you can
+create repositories and publish the project later.</p>
 <h4 id="install-nodejs">Install Node.js<a class="headerlink" href="#install-nodejs" title="Permanent link">&para;</a></h4>
-<p>Install Node.js from <a href="https://nodejs.org">nodejs.org</a>. Choose the <strong>LTS</strong> version
-because it is the safest option for beginners. Then open Cursor and sign in using
-your preferred AI provider.</p>
+<p>Install Node.js from <a href="https://nodejs.org">nodejs.org</a>. Choose the <strong>LTS</strong>
+(Long-Term Support) version because it is the safest option for beginners. Then
+open Cursor and sign in using your preferred AI provider.</p>
 <p><img alt="Node.js download page with the Get Node.js button highlighted" loading="lazy" src="../images/node-download.png" /></p>
+<p>After installation, open a terminal and run both of these commands:</p>
+<div class="highlight"><pre><span></span><code>node<span class="w"> </span>--version
+npm<span class="w"> </span>--version
+</code></pre></div>
+<p>Both commands should display version numbers.</p>
 <h4 id="verify-your-installation">Verify your installation<a class="headerlink" href="#verify-your-installation" title="Permanent link">&para;</a></h4>
 <p>Create a new folder called <code>study-task-tracker</code>. Open this folder in Cursor and
 select it as your workspace.</p>
@@ -1084,14 +1101,19 @@ select it as your workspace.</p>
 <p>How do I see the website</p>
 </div>
 <h3 id="expected-result_1">Expected Result<a class="headerlink" href="#expected-result_1" title="Permanent link">&para;</a></h3>
-<p>You should see a webpage that displays <strong>Hello World</strong>.</p>
+<p>You should see a webpage that displays <strong>Hello World</strong>. You should also be able to
+run <code>git --version</code>, <code>node --version</code>, and <code>npm --version</code> without an error.</p>
 <p><img alt="Browser showing the Hello World page" loading="lazy" src="../images/hello-world-page.png" /></p>
 <h3 id="troubleshooting_1">Troubleshooting<a class="headerlink" href="#troubleshooting_1" title="Permanent link">&para;</a></h3>
 <ul>
-<li>If Cursor does not open, restart your computer and try again.</li>
-<li>If Node.js is not found, reinstall Node.js and restart Cursor.</li>
-<li>If the project does not run, ask the AI to explain the error message in simple
-  terms.</li>
+<li>If Cursor does not open, restart your computer and try again. If the problem
+  continues, reinstall the version for your operating system.</li>
+<li>If Git, Node.js, or npm is not found, close and reopen the terminal. If the
+  command still fails, reinstall the tool and restart your computer.</li>
+<li>If the page is blank, confirm that the file is named <code>index.html</code> and that it
+  contains the saved HTML code.</li>
+<li>If the project does not run, copy the exact error message and ask the AI to
+  explain it in simple terms before requesting a fix.</li>
 </ul>
 
 
