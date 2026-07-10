@@ -25,6 +25,8 @@ Possible improvements include:
 - Clearer function names
 - Better file organization
 
+![Example of a small refactor that improves names and readability without changing behavior](images/refactor.png){ loading=lazy }
+
 ### Expected Result
 
 The app should work the same way, but the code should be cleaner.
@@ -65,6 +67,8 @@ Your checklist can include:
 
 Run every test and record **Pass** or **Fix**. When a test fails, fix that one
 problem and then repeat the full checklist.
+
+![Example manual testing checklist with expected results and status](images/testing-checklist.png){ loading=lazy }
 
 ### Expected Result
 
@@ -110,6 +114,8 @@ Ask the AI:
     Suggest beginner-friendly user experience improvements for my Study Task
     Tracker. Keep the design simple, preserve all working features, and explain
     each improvement before changing the code.
+
+![Example mobile layout with readable controls and touch-friendly buttons](images/mobile-ux.png){ loading=lazy }
 
 ### Expected Result
 

@@ -26,6 +26,8 @@ Complete this checklist before publishing:
 - [ ] The repository includes a README that explains the project
 - [ ] No passwords, private keys, or personal information are stored in the files
 
+![Example final local review and deployment-readiness checklist](images/deploy-readiness.png){ loading=lazy }
+
 ### Expected Result
 
 The project should pass the full testing checklist and be stored in a Git
@@ -67,6 +69,8 @@ finished project to share in a portfolio or class assignment.
     7. Wait for GitHub to display the public website link.
     8. Open the public link and repeat the main feature tests.
 
+    ![Simplified GitHub Pages settings and the resulting public link](images/github-pages.png){ loading=lazy }
+
 === "Option 2: Vercel"
 
     Use [Vercel](https://vercel.com) when you want an alternative deployment
@@ -79,6 +83,8 @@ finished project to share in a portfolio or class assignment.
     4. Keep the default settings for a plain HTML, CSS, and JavaScript project.
     5. Select **Deploy**.
     6. Open the public website link and repeat the main feature tests.
+
+    ![Simplified Vercel import and deployment screen](images/vercel-deploy.png){ loading=lazy }
 
 ### Expected Result
 

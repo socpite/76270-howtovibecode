@@ -24,6 +24,8 @@ accurate solution.
     error means in simple language, identify the likely cause, and do not change
     the code yet.
 
+![Example error message, simple explanation, and focused fix request](images/read-error-message.png){ loading=lazy }
+
 ### Expected Result
 
 You should understand which file and action caused the error before accepting a
@@ -71,6 +73,8 @@ A strong debugging prompt includes:
 - The specific feature that is broken
 - A request for the smallest possible fix
 
+![Comparison of a vague debugging prompt and a focused prompt](images/debugging-prompt.png){ loading=lazy }
+
 ### Expected Result
 
 The AI should give a focused explanation and a small change that addresses the
@@ -110,6 +114,8 @@ the entire project unless it is necessary.
     explain the cause, and suggest the smallest fix.
 
 If needed, restore a previous Git commit.
+
+![Example project summary for restarting an AI conversation](images/recover-fresh-chat.png){ loading=lazy }
 
 ### Expected Result
 

@@ -30,6 +30,8 @@ Before accepting the changes, review the files and check that the AI created:
 Open `index.html` and confirm that it links to `style.css` and `script.js`.
 Reject any unrelated framework or extra package unless you asked for it.
 
+![Example folder structure and review checklist before accepting the initial files](images/initial-files-review.png){ loading=lazy }
+
 ### Expected Result
 
 Your project folder should contain the three required files, and the page should
@@ -86,6 +88,8 @@ feature works.
     Save the tasks in the browser using localStorage. Load the saved tasks when
     the page opens so they remain after a refresh.
 
+![Example project screenshots after each feature is added and tested](images/build-one-feature.png){ loading=lazy }
+
 ### Expected Result
 
 Each feature should work before you move to the next one. At the end of this step,
@@ -128,6 +132,8 @@ Look at the changed files and check:
 - Which files were edited
 - Whether the change matches your request
 
+![Example change review showing code before and after an AI edit](images/review-changes.png){ loading=lazy }
+
 ### Expected Result
 
 You should understand the main purpose of the AI-generated code.
@@ -166,6 +172,8 @@ main actions:
 When something does not work, open the browser Developer Tools and check the
 Console. Copy the complete error message, including the file name and line
 number.
+
+![Example of testing the running application and checking the browser Console](images/test-and-console.png){ loading=lazy }
 
 ### Expected Result
 
@@ -220,6 +228,8 @@ Useful commit messages include:
 - Add complete task feature
 - Add delete task feature
 - Add localStorage saving
+
+![Example terminal commands and a successful Git commit](images/git-save.png){ loading=lazy }
 
 ### Expected Result
 

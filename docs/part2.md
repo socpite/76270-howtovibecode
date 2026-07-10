@@ -70,6 +70,8 @@ The AI should give you a checklist such as:
 - Improve the design
 - Test the app
 
+![Example of an AI-generated development checklist](images/ai-dev-checklist.png){ loading=lazy }
+
 ### Expected Result
 
 You should have a simple checklist of development tasks.
