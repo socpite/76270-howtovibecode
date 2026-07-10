@@ -13,16 +13,22 @@ coding disappear immediately. Tools such as ChatGPT, Claude, Cursor, and GitHub
 Copilot allow people to describe what they want in plain English (a *prompt*) and
 get working code in return. AI researcher Andrej Karpathy introduced
 "vibe coding" in February 2025 to describe this conversational style of
-development, where a person prompts, gets an output, and continues making changes
-based on what happens.
+development, where a person prompts, gets an output, and iterates based on how
+closely the AI's response matches their target.
 
 Vibecoding can feel magical. A person can begin with a rough idea for an app or
 website and produce a working prototype much faster than they could by writing
-everything from scratch. However, a good prompt does not always lead to a
-reliable product. AI-generated code can misunderstand the request when too many
-features are added at once, or when the prompt isn't clear. These tools can
-support rapid prototyping and build confidence, but the resulting code may still
-be error-prone.
+everything from scratch. For example, someone could type, *"Build a personal
+budget tracker that lets me enter income and expenses, shows my remaining
+balance, and warns me when spending is too high."* The AI tool could generate the
+first version of the app, and the user could then test it and ask it to add
+features one at a time.
+
+However, a good prompt does not always lead to a reliable product. AI-generated
+code can misunderstand the request when too many features are added at once, or
+when the prompt isn't clear. These tools can support rapid prototyping and build
+confidence, but the resulting code may still be error-prone, and you might not
+receive what you prompted and expected.
 
 So, this manual teaches a more controlled and responsible way to vibecode. We
 won't ask AI to create an entire application in one prompt. Instead, you will:
@@ -37,11 +43,11 @@ won't ask AI to create an entire application in one prompt. Instead, you will:
 
 ![The professional vibecoding loop: Define, Plan, Build, Test, Debug, Ship](images/vibecoding-loop.png){ loading=lazy }
 
-The guide will walk you through building a simple web-based **Study Task Tracker**
-using HTML, CSS, JavaScript, Git, GitHub, and an AI coding assistant.
-
-The goal is to help you use AI as a coding partner while still staying in control
-of the project.
+!!! tip "TL;DR"
+    This guide walks you through building a simple web-based **Study Task Tracker**
+    using HTML, CSS, JavaScript, Git, GitHub, and an AI coding assistant — so you
+    can understand and put vibecoding into practice while staying in control of
+    the project.
 
 ## What you will build
 

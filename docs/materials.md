@@ -2,12 +2,30 @@
 
 ## Required materials
 
+This guide walks you through building a simple web-based **Study Task Tracker**.
+The project uses:
+
+- **HTML** — structures the page (task list, input fields, buttons)
+- **CSS** — styles the layout, colors, and responsiveness
+- **JavaScript** — handles logic (adding/removing tasks, marking complete, saving
+  data)
+- **[Git](https://git-scm.com/)** — tracks changes and version history of the
+  project
+- **[GitHub](https://github.com/)** — hosts the code remotely and enables
+  collaboration/backup
+- **AI coding assistant** (e.g., [Claude](https://claude.ai/)) — acts as a
+  pair-programming partner for writing, explaining, and debugging code
+
+The goal is to help you use AI as a coding partner while still staying in control
+of the project.
+
 | Item | What it is for |
 | --- | --- |
-| **Computer and browser** | Any current laptop with Chrome, Edge, Firefox, or Safari. |
-| **AI coding assistant** | Cursor, ChatGPT, Claude, or another assistant approved by your course or workplace. |
-| **Code editor** | Cursor, VS Code, or another plain-text editor. |
-| **GitHub account** | Needed for version control and GitHub Pages publishing. |
+| **Computer and browser** | Any current laptop with [Google Chrome](https://www.google.com/chrome/), [Microsoft Edge](https://www.microsoft.com/edge), [Mozilla Firefox](https://www.mozilla.org/firefox/), or [Safari](https://www.apple.com/safari/). |
+| **AI coding assistant** | [Cursor](https://cursor.com/), [ChatGPT](https://chatgpt.com/), [Claude](https://claude.ai/), or another assistant approved by your course or workplace. |
+| **Code editor** | [Cursor](https://cursor.com/), [Visual Studio Code](https://code.visualstudio.com/), or another plain-text code editor. |
+| **GitHub account** | Create a free account through [GitHub Sign Up](https://github.com/signup). It is needed for version control, storing the project remotely, and publishing through [GitHub Pages](https://pages.github.com/). |
+| **Git** | Download [Git](https://git-scm.com/) to track changes and maintain the version history of the project. |
 | **Internet connection** | Needed for AI responses and GitHub; the app itself can run locally. |
 
 ## Choose one tool lane

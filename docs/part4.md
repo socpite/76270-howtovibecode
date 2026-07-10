@@ -13,23 +13,30 @@ accurate solution.
 
 ### Instructions
 
-1. Copy the full error message.
-2. Copy the related code if needed.
-3. Ask the AI to explain the error first.
-4. Ask for a small fix.
+1. Reproduce the problem once so you know exactly what action causes it.
+2. Copy the first complete error message from the Console or terminal.
+3. Copy the related code only when it is needed.
+4. Ask the AI to explain the error before asking for a fix.
+5. Request the smallest possible change and test it immediately.
 
 !!! quote "Prompt"
-    Here is the error message. Please explain what it means in simple language
-    before fixing it.
+    Here is the complete error message and the related code. Explain what the
+    error means in simple language, identify the likely cause, and do not change
+    the code yet.
 
 ### Expected Result
 
-You should understand what caused the error and how to fix it.
+You should understand which file and action caused the error before accepting a
+fix.
 
 ### Troubleshooting
 
-- If there are many errors, fix the first one first.
-- If the error does not mention your code, ask the AI what file you should check.
+- If there are many errors, start with the first error because later errors may be
+  caused by it.
+- If the error does not mention your code, ask which file, browser setting, or
+  tool you should check.
+- If the proposed fix rewrites the project, reject it and request a smaller
+  change.
 
 ---
 
@@ -50,26 +57,31 @@ the real problem faster.
     Fix my app.
 
 !!! success "Good prompt"
-    My Study Task Tracker lets me add tasks, but the delete button does not work.
-    Here is my HTML and JavaScript. Please explain the problem and fix only the
-    delete feature.
+    My Study Task Tracker lets me add tasks, but the Delete button does not work.
+    I expected the selected task to disappear, but nothing happens. The Console
+    shows "deleteTask is not defined." Here is my HTML and JavaScript. Please
+    explain the cause and fix only the delete feature.
 
-A good debugging prompt should include:
+A strong debugging prompt includes:
 
 - What you expected to happen
 - What actually happened
-- The error message
-- The related code
+- The complete error message
+- The related code or file names
 - The specific feature that is broken
+- A request for the smallest possible fix
 
 ### Expected Result
 
-The AI should give a more focused and useful answer.
+The AI should give a focused explanation and a small change that addresses the
+named problem.
 
 ### Troubleshooting
 
-- If the AI gives a large rewrite, ask it to make the smallest possible fix.
-- If the fix creates a new problem, return to the last working version.
+- If the AI gives a large rewrite, ask it to preserve working features and change
+  only the broken function.
+- If the fix creates a new problem, return to the last working Git commit and
+  provide a more specific prompt.
 
 ---
 
@@ -86,20 +98,23 @@ the AI more accurate.
 
 ### Instructions
 
-Start a new chat and give the AI a short summary. Example:
+Start a new chat and provide a short summary of the current project, the working
+features, the exact problem, and the files related to that problem. Do not paste
+the entire project unless it is necessary.
 
 !!! quote "Prompt"
     I am building a Study Task Tracker using HTML, CSS, and JavaScript. The app
     can add tasks, mark them complete, delete tasks, and save tasks in
     localStorage. The current problem is that completed tasks are not staying
-    completed after refreshing the page.
+    completed after refreshing the page. Review only index.html and script.js,
+    explain the cause, and suggest the smallest fix.
 
-Share only the files related to the problem. If needed, restore a previous Git
-commit.
+If needed, restore a previous Git commit.
 
 ### Expected Result
 
-The AI should understand the project again and give useful help.
+The AI should understand the current project state and provide a focused response
+without repeating earlier failed approaches.
 
 ### Troubleshooting
 

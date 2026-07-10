@@ -64,32 +64,58 @@ you write code, ask AI for help, test your app, and save your work.
 
 ### Instructions
 
+A correct setup prevents many beginner problems. Cursor gives you a code editor
+with AI features, Git saves versions of your work, GitHub stores the project
+online, and Node.js provides common development tools. For this simple HTML
+project you can open the file directly in a browser, but installing Node.js
+prepares your computer for later projects.
+
 #### Install Cursor
 
 Install Cursor from [cursor.com](https://cursor.com). Cursor is a code editor with
-AI features built in.
+AI features built in. Choose the download for your operating system, run the
+installer, and keep the default settings unless your instructor provides
+different directions.
 
 ![Cursor download page](images/cursor-download.png){ loading=lazy }
 
 #### Install Git
 
 Install Git from [git-scm.com](https://git-scm.com). Git helps you save versions
-of your project.
+of your project. Use the recommended installer options.
 
 ![Git download page](images/git-download.png){ loading=lazy }
+
+After installation, open a terminal and run:
+
+```bash
+git --version
+```
+
+A version number confirms that Git is installed.
 
 #### Create a GitHub account
 
 Create a GitHub account at [github.com](https://github.com). GitHub lets you store
-your project online and publish it later.
+your project online and publish it later. Verify your email address so you can
+create repositories and publish the project later.
 
 #### Install Node.js
 
-Install Node.js from [nodejs.org](https://nodejs.org). Choose the **LTS** version
-because it is the safest option for beginners. Then open Cursor and sign in using
-your preferred AI provider.
+Install Node.js from [nodejs.org](https://nodejs.org). Choose the **LTS**
+(Long-Term Support) version because it is the safest option for beginners. Then
+open Cursor and sign in using your preferred AI provider.
 
 ![Node.js download page with the Get Node.js button highlighted](images/node-download.png){ loading=lazy }
+
+After installation, open a terminal and run both of these commands:
+
+```bash
+node --version
+npm --version
+```
+
+Both commands should display version numbers.
 
 #### Verify your installation
 
@@ -116,13 +142,18 @@ Follow the AI instructions to see the website. If it does not have any instructi
 
 ### Expected Result
 
-You should see a webpage that displays **Hello World**.
+You should see a webpage that displays **Hello World**. You should also be able to
+run `git --version`, `node --version`, and `npm --version` without an error.
 
 ![Browser showing the Hello World page](images/hello-world-page.png){ loading=lazy }
 
 ### Troubleshooting
 
-- If Cursor does not open, restart your computer and try again.
-- If Node.js is not found, reinstall Node.js and restart Cursor.
-- If the project does not run, ask the AI to explain the error message in simple
-  terms.
+- If Cursor does not open, restart your computer and try again. If the problem
+  continues, reinstall the version for your operating system.
+- If Git, Node.js, or npm is not found, close and reopen the terminal. If the
+  command still fails, reinstall the tool and restart your computer.
+- If the page is blank, confirm that the file is named `index.html` and that it
+  contains the saved HTML code.
+- If the project does not run, copy the exact error message and ask the AI to
+  explain it in simple terms before requesting a fix.

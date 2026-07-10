@@ -8,32 +8,34 @@ Check that the project is ready to publish.
 
 ### Why This Matters
 
-Before sharing your app, you should make sure it works correctly and has no
-obvious errors.
+Deployment makes the project public. A final review prevents you from publishing a
+broken feature, missing file, or unfinished description.
 
 ### Instructions
 
-Use this checklist:
+Complete this checklist before publishing:
 
 - [ ] The app opens correctly
 - [ ] All buttons work
-- [ ] Tasks can be added
-- [ ] Tasks can be completed
-- [ ] Tasks can be deleted
-- [ ] Tasks are saved after refresh
+- [ ] Tasks can be added, completed, and deleted
+- [ ] Tasks remain after the page is refreshed
 - [ ] The design is readable
-- [ ] The app works on mobile
+- [ ] The app works on a mobile-sized screen
 - [ ] The code is saved in Git
-- [ ] The README file explains the project
+- [ ] `git status` shows no unexpected changes
+- [ ] The repository includes a README that explains the project
+- [ ] No passwords, private keys, or personal information are stored in the files
 
 ### Expected Result
 
-Your app should be ready to publish online.
+The project should pass the full testing checklist and be stored in a Git
+repository before you publish it.
 
 ### Troubleshooting
 
-- If something breaks, fix it before deployment.
-- If you are unsure, ask the AI to review your project checklist.
+- If something breaks, fix it and rerun the full checklist before deployment.
+- If you are unsure whether the project is ready, ask the AI to review the
+  checklist only. Do not ask it to make broad changes at the last minute.
 
 ---
 
@@ -52,31 +54,44 @@ finished project to share in a portfolio or class assignment.
 
 === "Option 1: GitHub Pages"
 
-    Use GitHub Pages if your project only uses HTML, CSS, and JavaScript.
+    Use GitHub Pages when the project uses only HTML, CSS, and JavaScript.
 
-    1. Upload your project to GitHub.
-    2. Open the repository settings.
-    3. Go to **Pages**.
-    4. Select the `main` branch.
-    5. Save the settings.
-    6. Wait for GitHub to create the website link.
+    1. Create a new repository on [github.com](https://github.com) and name it
+       `study-task-tracker`.
+    2. Follow GitHub's instructions to connect the local project and push the
+       `main` branch.
+    3. Open the repository **Settings**.
+    4. Select **Pages**.
+    5. Under **Build and deployment**, choose **Deploy from a branch**.
+    6. Select the `main` branch and the root (`/`) folder, then save.
+    7. Wait for GitHub to display the public website link.
+    8. Open the public link and repeat the main feature tests.
 
 === "Option 2: Vercel"
 
-    Use Vercel if your project has a more advanced setup.
+    Use [Vercel](https://vercel.com) when you want an alternative deployment
+    service or when a later project uses a more advanced setup.
 
-    1. Go to Vercel.
-    2. Import your GitHub repository.
-    3. Keep the default settings.
-    4. Click **Deploy**.
-    5. Open the live website link.
+    1. Go to [vercel.com](https://vercel.com) and sign in with your GitHub
+       account.
+    2. Select **Add New Project** or **New Project**.
+    3. Import the `study-task-tracker` repository.
+    4. Keep the default settings for a plain HTML, CSS, and JavaScript project.
+    5. Select **Deploy**.
+    6. Open the public website link and repeat the main feature tests.
 
 ### Expected Result
 
-Your Study Task Tracker should be available online through a public link.
+Your Study Task Tracker should be available through a public link, and the public
+version should behave the same as the local version.
 
 ### Troubleshooting
 
-- If the page does not load, check that your main file is named `index.html`.
-- If the design is missing, check that `style.css` is linked correctly.
-- If the JavaScript does not work, check that `script.js` is linked correctly.
+- If the page does not load, confirm that the main file is named `index.html` and
+  is located in the repository root.
+- If the design is missing, confirm that the path to `style.css` matches the file
+  name and letter capitalization.
+- If the JavaScript does not work, confirm that the path to `script.js` is correct
+  and check the browser Console on the public site.
+- If GitHub Pages or Vercel shows an old version, confirm that the latest commit
+  was pushed and wait a few minutes before refreshing.

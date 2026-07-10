@@ -51,7 +51,9 @@ Testing helps confirm that your app still works after changes.
 Ask the AI:
 
 !!! quote "Prompt"
-    Create a simple testing checklist for my Study Task Tracker.
+    Create a beginner-friendly manual testing checklist for my Study Task Tracker.
+    Include adding, completing, deleting, saving after refresh, and mobile layout.
+    Give each test an expected result.
 
 Your checklist can include:
 
@@ -61,14 +63,20 @@ Your checklist can include:
 - Are tasks saved after refreshing?
 - Does the app work on a phone screen?
 
+Run every test and record **Pass** or **Fix**. When a test fails, fix that one
+problem and then repeat the full checklist.
+
 ### Expected Result
 
-You should have a simple list of tests you can run manually.
+You should have a completed checklist showing that all required features work
+together.
 
 ### Troubleshooting
 
-- If a test fails, fix one problem at a time.
-- If you do not understand the failure, ask the AI to explain it simply.
+- If a test fails, reproduce the problem and record the exact steps.
+- If you do not understand the failure, ask the AI to explain why the expected
+  result and actual result are different.
+- After a fix, rerun the failed test and the earlier tests.
 
 ---
 
@@ -87,25 +95,32 @@ understand what to do without confusion.
 
 Review the app for:
 
-- Clear buttons
+- Clear button labels
 - Easy-to-read text
-- Good spacing
-- Mobile layout
+- Consistent spacing
+- A mobile-friendly layout
 - Visible completed tasks
-- Simple colors
-- Helpful empty message when there are no tasks
+- Simple colors with good contrast
+- A helpful empty message when there are no tasks
+- Keyboard focus that is easy to see
 
 Ask the AI:
 
 !!! quote "Prompt"
     Suggest beginner-friendly user experience improvements for my Study Task
-    Tracker.
+    Tracker. Keep the design simple, preserve all working features, and explain
+    each improvement before changing the code.
 
 ### Expected Result
 
-The app should be easier to read, use, and understand.
+The app should be easy to understand, readable at different screen sizes, and
+simple to use without instructions.
 
 ### Troubleshooting
 
-- If the design becomes too complicated, ask the AI to keep it simple.
-- If the app looks bad on mobile, ask the AI to improve the responsive layout.
+- If the design becomes too complicated, ask the AI to remove decorative elements
+  and keep the layout simple.
+- If the app looks bad on mobile, provide the approximate screen width and ask the
+  AI to adjust only the responsive CSS.
+- If text is difficult to read, improve contrast and font size before adding more
+  design effects.

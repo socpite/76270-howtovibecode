@@ -4,14 +4,16 @@ Before submitting or sharing your project, confirm that you completed these item
 
 - [ ] I chose one small project.
 - [ ] I wrote a clear one-sentence project description.
-- [ ] I installed the required tools.
-- [ ] I asked AI for a development plan.
-- [ ] I built one feature at a time.
-- [ ] I tested after each feature.
-- [ ] I saved progress with Git.
+- [ ] I installed and verified the required tools.
+- [ ] I asked the AI for a small development plan.
+- [ ] I built and tested one feature at a time.
+- [ ] I reviewed AI changes before accepting them.
+- [ ] I saved working versions with Git.
 - [ ] I read and explained error messages before fixing them.
-- [ ] I improved the design and user experience.
+- [ ] I ran the full testing checklist.
+- [ ] I improved the design and mobile experience.
 - [ ] I prepared the project for deployment.
+- [ ] I tested the public website link.
 
 ---
 

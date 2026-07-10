@@ -9,7 +9,8 @@ Create the basic project structure.
 ### Why This Matters
 
 A clear project structure keeps your files organized and makes it easier for the
-AI to help you.
+AI to edit the correct file. For this beginner project, use plain HTML, CSS, and
+JavaScript instead of adding a framework.
 
 ### Instructions
 
@@ -17,7 +18,8 @@ Ask the AI:
 
 !!! quote "Prompt"
     Create the initial files for a Study Task Tracker using HTML, CSS, and
-    JavaScript. Use three files: index.html, style.css, and script.js.
+    JavaScript. Use exactly three files: index.html, style.css, and script.js.
+    Add a simple page heading, but do not build the task features yet.
 
 Before accepting the changes, review the files and check that the AI created:
 
@@ -25,14 +27,22 @@ Before accepting the changes, review the files and check that the AI created:
 - `style.css`
 - `script.js`
 
+Open `index.html` and confirm that it links to `style.css` and `script.js`.
+Reject any unrelated framework or extra package unless you asked for it.
+
 ### Expected Result
 
-Your project folder should contain the basic files needed for the app.
+Your project folder should contain the three required files, and the page should
+open in the browser without an error.
 
 ### Troubleshooting
 
-- If a file is missing, ask the AI to create only that file.
-- If the app does not open, ask the AI to check the file links.
+- If a file is missing, ask the AI to create only that file. Example: "Create
+  only `style.css` and do not change the other files."
+- If the design does not appear, check that `index.html` contains a link to
+  `style.css`.
+- If the buttons later do not work, check that `index.html` loads `script.js`
+  near the end of the body or uses the `defer` attribute.
 
 ---
 
@@ -49,37 +59,46 @@ everything at once, it becomes harder to know what caused a problem.
 
 ### Instructions
 
-Start with the task input feature. Ask the AI:
+Follow the sequence below. Do not move to the next prompt until the current
+feature works.
+
+**Feature 1: Add tasks**
 
 !!! quote "Prompt"
-    Add an input box and a button so the user can type a study task and add it to
-    a list.
+    Add an input box and an Add Task button so the user can type a study task and
+    add it to a list. Change only the files required for this feature.
 
-After that works, ask:
-
-!!! quote "Prompt"
-    Add a feature that lets the user mark a task as complete.
-
-Then ask:
+**Feature 2: Complete tasks**
 
 !!! quote "Prompt"
-    Add a delete button for each task.
+    Add a feature that lets the user mark a task as complete. Keep the existing
+    add-task feature working.
 
-Then ask:
+**Feature 3: Delete tasks**
 
 !!! quote "Prompt"
-    Save the tasks in the browser using localStorage.
+    Add a Delete button for each task. Delete only the selected task. Keep the
+    other features unchanged.
+
+**Feature 4: Save tasks**
+
+!!! quote "Prompt"
+    Save the tasks in the browser using localStorage. Load the saved tasks when
+    the page opens so they remain after a refresh.
 
 ### Expected Result
 
-Each feature should work before you move to the next one.
+Each feature should work before you move to the next one. At the end of this step,
+tasks should be addable, completable, deletable, and saved after a refresh.
 
 ### Troubleshooting
 
-- If the AI changes unrelated parts of the project, ask it to only edit the needed
-  file.
-- If the AI forgets earlier requirements, remind it of the project goal and
-  current features.
+- If the AI changes unrelated parts of the project, reject the change and ask it
+  to edit only the file or feature you named.
+- If the AI forgets earlier requirements, briefly restate the current working
+  features and the single new feature you want.
+- If a new feature breaks an older feature, return to the last working Git commit
+  and try a smaller prompt.
 
 ---
 
@@ -134,25 +153,32 @@ many issues at the end.
 
 ### Instructions
 
-Open your project in the browser. Test each feature:
+Open your project in the browser and test the newest feature. Then repeat the
+main actions:
 
 - Add a task
 - Mark a task as complete
 - Delete a task
 - Refresh the page
-- Check if tasks are still saved
+- Confirm that saved tasks remain
+- Resize the browser to check a smaller screen
 
-If there is an error, open Developer Tools and check the Console.
+When something does not work, open the browser Developer Tools and check the
+Console. Copy the complete error message, including the file name and line
+number.
 
 ### Expected Result
 
-The newest feature should work correctly before you continue.
+The newest feature should work correctly, and the previously completed features
+should still work.
 
 ### Troubleshooting
 
-- If the page is blank, check the Console for errors.
-- If tasks do not save, ask the AI to review the localStorage code.
-- If a button does not work, check that JavaScript is connected correctly.
+- If the page is blank, check the Console for the first error.
+- If tasks do not save, ask the AI to review only the localStorage save and load
+  functions.
+- If a button does not work, confirm that the JavaScript file is connected and
+  that the button ID matches the JavaScript selector.
 
 ---
 
@@ -169,19 +195,42 @@ working version.
 
 ### Instructions
 
-After each feature works, save your progress using Git. Example commit messages:
+The first time you use Git in the project folder, open the terminal in Cursor and
+run these commands one at a time:
+
+```bash
+git init
+git status
+git add .
+git commit -m "Create initial project"
+```
+
+After each new feature works, repeat the following process:
+
+1. Run `git status` and review the changed files.
+2. Run `git add .` to stage the files you intend to save.
+3. Run `git status` again and confirm that the correct files are staged.
+4. Run `git commit -m "Clear description of the feature"`.
+5. Run `git log --oneline` to confirm that the commit appears in the history.
+
+Useful commit messages include:
 
 - Add basic page layout
 - Add task input feature
 - Add complete task feature
 - Add delete task feature
-- Add local storage saving
+- Add localStorage saving
 
 ### Expected Result
 
-You should have several saved versions of your project.
+You should have several small Git commits that represent working stages of the
+application.
 
 ### Troubleshooting
 
-- If you forgot to commit, commit your current working version now.
-- If you committed the wrong files, ask the AI how to check Git status and fix it.
+- If Git asks for your name and email, follow the displayed instructions to
+  configure `git config user.name` and `git config user.email`, then retry the
+  commit.
+- If you forgot to commit, test the current version and create a commit now.
+- If you staged the wrong file, run `git restore --staged <filename>` before
+  committing. Ask the AI to explain the command if you are unsure.
