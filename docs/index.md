@@ -1,70 +1,83 @@
-# How to Vibe Code Like a Pro
-
-**A Beginner-Friendly Manual for Building Software with AI**
-
-*Prepared by Hussain, Yousef, and Minh*
-
+---
+title: How to Vibe Code Like a Pro
+hide:
+  - navigation
+  - toc
+  - footer
 ---
 
-## Introduction
+<div class="vibe-cover" data-vibe-cover>
+  <div class="vibe-noise" aria-hidden="true"></div>
+  <div class="vibe-orb vibe-orb--one" aria-hidden="true"></div>
+  <div class="vibe-orb vibe-orb--two" aria-hidden="true"></div>
 
-AI is changing the way people build software, but it is not making traditional
-coding disappear immediately. Tools such as ChatGPT, Claude, Cursor, and GitHub
-Copilot allow people to describe what they want in plain English (a *prompt*) and
-get working code in return. AI researcher Andrej Karpathy introduced
-"vibe coding" in February 2025 to describe this conversational style of
-development, where a person prompts, gets an output, and iterates based on how
-closely the AI's response matches their target.
+  <div class="ai-mascot ai-mascot--claude" data-mascot data-vx="2.45" data-vy="1.85" aria-hidden="true">
+    <div class="mascot-character">
+      <i class="mascot-arm mascot-arm--left"></i><i class="mascot-arm mascot-arm--right"></i>
+      <div class="mascot-logo">
+        <svg viewBox="0 0 100 100">
+          <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="8">
+            <path d="M50 13v74M13 50h74M24 24l52 52M76 24L24 76"/>
+            <path d="M34 16l32 68M16 34l68 32M66 16L34 84M84 34L16 66" stroke-width="5"/>
+          </g>
+        </svg>
+      </div>
+      <i class="mascot-leg mascot-leg--left"></i><i class="mascot-leg mascot-leg--right"></i>
+    </div>
+  </div>
 
-Vibecoding can feel magical. A person can begin with a rough idea for an app or
-website and produce a working prototype much faster than they could by writing
-everything from scratch. For example, someone could type, *"Build a personal
-budget tracker that lets me enter income and expenses, shows my remaining
-balance, and warns me when spending is too high."* The AI tool could generate the
-first version of the app, and the user could then test it and ask it to add
-features one at a time.
+  <div class="ai-mascot ai-mascot--codex" data-mascot data-vx="-2.1" data-vy="2.35" aria-hidden="true">
+    <div class="mascot-character">
+      <i class="mascot-arm mascot-arm--left"></i><i class="mascot-arm mascot-arm--right"></i>
+      <div class="mascot-logo">
+        <svg viewBox="0 0 100 100">
+          <path d="M50 7 86 28v44L50 93 14 72V28z" fill="none" stroke="currentColor" stroke-width="6"/>
+          <path d="m34 38 13 12-13 12M52 64h16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="7"/>
+        </svg>
+      </div>
+      <i class="mascot-leg mascot-leg--left"></i><i class="mascot-leg mascot-leg--right"></i>
+    </div>
+  </div>
 
-However, a good prompt does not always lead to a reliable product. AI-generated
-code can misunderstand the request when too many features are added at once, or
-when the prompt isn't clear. These tools can support rapid prototyping and build
-confidence, but the resulting code may still be error-prone, and you might not
-receive what you prompted and expected.
+  <div class="ai-mascot ai-mascot--cursor" data-mascot data-vx="2.7" data-vy="-1.9" aria-hidden="true">
+    <div class="mascot-character">
+      <i class="mascot-arm mascot-arm--left"></i><i class="mascot-arm mascot-arm--right"></i>
+      <div class="mascot-logo">
+        <svg viewBox="0 0 100 100">
+          <path d="M50 7 88 29v43L50 94 12 72V29z" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="6"/>
+          <path d="M50 7v43m0 0 38-21M50 50 12 29m38 21v44m0-44 38 22M50 50 12 72" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="5"/>
+          <path d="m42 31 29 19-15 4-7 14z" fill="currentColor"/>
+        </svg>
+      </div>
+      <i class="mascot-leg mascot-leg--left"></i><i class="mascot-leg mascot-leg--right"></i>
+    </div>
+  </div>
 
-So, this manual teaches a more controlled and responsible way to vibecode. We
-won't ask AI to create an entire application in one prompt. Instead, you will:
+  <div class="ai-mascot ai-mascot--gemini" data-mascot data-vx="-2.55" data-vy="-2.15" aria-hidden="true">
+    <div class="mascot-character">
+      <i class="mascot-arm mascot-arm--left"></i><i class="mascot-arm mascot-arm--right"></i>
+      <div class="mascot-logo">
+        <svg viewBox="0 0 100 100">
+          <path d="M50 7C53 32 68 47 93 50 68 53 53 68 50 93 47 68 32 53 7 50 32 47 47 32 50 7Z" fill="currentColor"/>
+        </svg>
+      </div>
+      <i class="mascot-leg mascot-leg--left"></i><i class="mascot-leg mascot-leg--right"></i>
+    </div>
+  </div>
 
-- write a project brief and learn to define a clear goal,
-- prompt for a plan instead of demanding a complete app in one message,
-- generate one part at a time,
-- test each feature,
-- debug from evidence,
-- save versions with Git, and
-- publish and explain the final result.
-
-![The professional vibecoding loop: Define, Plan, Build, Test, Debug, Ship](images/vibecoding-loop.png){ loading=lazy }
-
-!!! tip "TL;DR"
-    This guide walks you through building a simple web-based **Study Task Tracker**
-    using HTML, CSS, JavaScript, Git, GitHub, and an AI coding assistant — so you
-    can understand and put vibecoding into practice while staying in control of
-    the project.
-
-## What you will build
-
-!!! info "Project: Study Task Tracker"
-    Users can add study tasks, mark them complete, delete them, and save them in
-    the browser.
-
-## How the steps are organized
-
-Every step in this manual follows the same pattern:
-
-| Section | What it tells you |
-| --- | --- |
-| **Goal** | What you should achieve in the step |
-| **Why This Matters** | The reason the step is worth doing |
-| **Instructions** | What you need to do |
-| **Expected Result** | How to know the step worked |
-| **Troubleshooting** | Common problems and simple fixes |
-
-Ready? Start with [Materials &amp; Setup](materials.md).
+  <section class="cover-stage cover-stage--hero" aria-labelledby="cover-title">
+    <div class="cover-grid" aria-hidden="true"></div>
+    <div class="cover-copy">
+      <h1 id="cover-title">How to Vibe Code<br><em>Like a Pro</em></h1>
+      <p class="cover-subtitle">A Beginner-Friendly Manual for Building Software with AI</p>
+      <div class="cover-authors">
+        <span>Prepared by</span>
+        <strong>Hussain, Yousef, and Minh</strong>
+      </div>
+      <a class="get-started" href="guide/">
+        <span>Get Started</span>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+    </div>
+  </section>
+</div>

@@ -5,18 +5,19 @@ site_url: https://socpite.github.io/76270-howtovibecode/
 
 theme:
   name: material
+  logo: images/cmu-logo.png
   palette:
     - media: "(prefers-color-scheme: light)"
       scheme: default
-      primary: indigo
-      accent: indigo
+      primary: custom
+      accent: custom
       toggle:
         icon: material/weather-night
         name: Switch to dark mode
     - media: "(prefers-color-scheme: dark)"
       scheme: slate
-      primary: indigo
-      accent: indigo
+      primary: custom
+      accent: custom
       toggle:
         icon: material/weather-sunny
         name: Switch to light mode
@@ -27,6 +28,12 @@ theme:
     - navigation.footer
     - content.code.copy
     - toc.follow
+
+extra_css:
+  - stylesheets/cover.css
+
+extra_javascript:
+  - javascripts/cover.js
 
 markdown_extensions:
   - admonition
@@ -43,6 +50,7 @@ markdown_extensions:
 
 nav:
   - Home: index.md
+  - How to Vibe Code Like a Pro: guide.md
   - Materials & Setup: materials.md
   - Safety & Disclaimer: disclaimer.md
   - "Part 1: Before You Start": part1.md
