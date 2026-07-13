@@ -1,0 +1,70 @@
+/* Make "Step N" headings pop as a solid banner instead of blending in */
+.md-typeset h2.step {
+  color: #ffffff;
+  background-color: var(--md-primary-fg-color);
+  padding: 0.55rem 0.95rem;
+  border-radius: 0.3rem;
+  margin-top: 2.5em;
+  scroll-margin-top: 3rem;
+  box-shadow: 0 0.15rem 1rem rgba(196, 18, 48, 0.35);
+}
+
+/* Keep the permalink anchor visible against the red banner */
+.md-typeset h2.step .headerlink {
+  color: rgba(255, 255, 255, 0.65);
+}
+
+.md-typeset h2.step:hover .headerlink {
+  color: #ffffff;
+}
+
+/* Color guide: each labeled section is wrapped in a colored block, so the color
+   spans the whole section as a navigation cue. Colors taken from the manual's
+   Color Guide (Goal / Why This Matters / Instructions / Troubleshooting). */
+.md-typeset .sec {
+  color: #1b2733;
+  padding: 0.4rem 1rem 0.9rem;
+  margin: 1.1rem 0;
+  border-radius: 0.3rem;
+  border-left: 0.35rem solid;
+}
+
+.md-typeset .sec--goal { background-color: #ddefd5; border-left-color: #4a9e5c; }
+.md-typeset .sec--why { background-color: #eaf3f8; border-left-color: #3a86b5; }
+.md-typeset .sec--instructions { background-color: #fff1bf; border-left-color: #d6a400; }
+.md-typeset .sec--troubleshooting { background-color: #fbe2d5; border-left-color: #d97644; }
+.md-typeset .sec--expected { background-color: #eef1f4; border-left-color: #8a99a8; }
+
+/* The section heading sits inside the colored block as plain, dark text */
+.md-typeset .sec > h3 {
+  color: #16212b;
+  margin-top: 0.6rem;
+}
+
+.md-typeset .sec > h3 .headerlink {
+  color: rgba(22, 33, 43, 0.45);
+}
+
+.md-typeset .sec a:not(.headerlink) {
+  color: #0b5aa2;
+}
+
+/* Color legend on the guide page (inline label chips) */
+.md-typeset .goal,
+.md-typeset .why,
+.md-typeset .instructions,
+.md-typeset .troubleshooting {
+  color: #1b2733;
+  padding: 0.35rem 0.75rem;
+  border-radius: 0.25rem;
+  border-left: 0.3rem solid;
+}
+
+.md-typeset .goal { background-color: #ddefd5; border-left-color: #4a9e5c; }
+.md-typeset .why { background-color: #eaf3f8; border-left-color: #3a86b5; }
+.md-typeset .instructions { background-color: #fff1bf; border-left-color: #d6a400; }
+.md-typeset .troubleshooting { background-color: #fbe2d5; border-left-color: #d97644; }
+
+.md-typeset .section-legend p {
+  margin: 0.4rem 0;
+}

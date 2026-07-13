@@ -1,7 +1,4 @@
-
-<!doctype html>
-<html lang="en" class="no-js">
-  <head>
+<!DOCTYPE html><html lang="en" class="no-js"><head>
     
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -49,13 +46,15 @@
       
         
         
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&amp;display=fallback">
         <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
       
     
     
       <link rel="stylesheet" href="../stylesheets/cover.css">
+    
+      <link rel="stylesheet" href="../stylesheets/extra.css">
     
     <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
@@ -63,7 +62,17 @@
 
     
     
-  </head>
+  <link href="../assets/stylesheets/glightbox.min.css" rel="stylesheet"><script src="../assets/javascripts/glightbox.min.js"></script><style id="glightbox-style">
+            html.glightbox-open { overflow: initial; height: 100%; }
+            .gslide-title { margin-top: 0px; user-select: text; }
+            .gslide-desc { color: #666; user-select: text; }
+            .gslide-image img { background: white; }
+            .gscrollbar-fixer { padding-right: 15px; }
+            .gdesc-inner { font-size: 0.75rem; }
+            body[data-md-color-scheme="slate"] .gdesc-inner { background: var(--md-default-bg-color); }
+            body[data-md-color-scheme="slate"] .gslide-title { color: var(--md-default-fg-color); }
+            body[data-md-color-scheme="slate"] .gslide-desc { color: var(--md-default-fg-color); }
+        </style></head>
   
   
     
@@ -105,7 +114,7 @@
     </a>
     <label class="md-header__button md-icon" for="__drawer">
       
-      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"></path></svg>
     </label>
     <div class="md-header__title" data-md-component="header-title">
       <div class="md-header__ellipsis">
@@ -130,20 +139,20 @@
     
     
     
-    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom" aria-label="Switch to dark mode" type="radio" name="__palette" id="__palette_0">
     
-      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden="">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"></path></svg>
       </label>
     
   
     
     
     
-    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom" aria-label="Switch to light mode" type="radio" name="__palette" id="__palette_1">
     
-      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden="">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"></path></svg>
       </label>
     
   
@@ -159,30 +168,30 @@
       
         <label class="md-header__button md-icon" for="__search">
           
-          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"></path></svg>
         </label>
         <div class="md-search" data-md-component="search" role="dialog">
   <label class="md-search__overlay" for="__search"></label>
   <div class="md-search__inner" role="search">
     <form class="md-search__form" name="search">
-      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required="">
       <label class="md-search__icon md-icon" for="__search">
         
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"></path></svg>
         
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"></path></svg>
       </label>
       <nav class="md-search__options" aria-label="Search">
         
         <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
           
-          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"></path></svg>
         </button>
       </nav>
       
     </form>
     <div class="md-search__output">
-      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix="">
         <div class="md-search-result" data-md-component="search-result">
           <div class="md-search-result__meta">
             Initializing search
@@ -212,7 +221,7 @@
           
             
               
-              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation">
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -229,7 +238,7 @@
     How to Vibe Code Like a Pro
   </label>
   
-  <ul class="md-nav__list" data-md-scrollfix>
+  <ul class="md-nav__list" data-md-scrollfix="">
     
       
       
@@ -299,7 +308,7 @@
   <span class="md-ellipsis">
     
   
-    Materials & Setup
+    Materials &amp; Setup
   
 
     
@@ -326,7 +335,7 @@
   <span class="md-ellipsis">
     
   
-    Safety & Disclaimer
+    Safety &amp; Disclaimer
   
 
     
@@ -484,7 +493,7 @@
       <span class="md-nav__icon md-icon"></span>
       Table of contents
     </label>
-    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
       
         <li class="md-nav__item">
   <a href="#step-10-read-error-messages" class="md-nav__link">
@@ -799,7 +808,7 @@
             
             
               
-              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc">
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -815,7 +824,7 @@
       <span class="md-nav__icon md-icon"></span>
       Table of contents
     </label>
-    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
       
         <li class="md-nav__item">
   <a href="#step-10-read-error-messages" class="md-nav__link">
@@ -1050,14 +1059,25 @@
 
 
 
-<h1 id="part-4-debugging">Part 4: Debugging<a class="headerlink" href="#part-4-debugging" title="Permanent link">&para;</a></h1>
-<h2 id="step-10-read-error-messages">Step 10: Read Error Messages<a class="headerlink" href="#step-10-read-error-messages" title="Permanent link">&para;</a></h2>
-<h3 id="goal">Goal<a class="headerlink" href="#goal" title="Permanent link">&para;</a></h3>
+<h1 id="part-4-debugging">Part 4: Debugging<a class="headerlink" href="#part-4-debugging" title="Permanent link">¶</a></h1>
+<div class="admonition note">
+<p class="admonition-title">You can skip this part if everything is working</p>
+<p>This part is for when something breaks. If your app is running smoothly and
+every feature works as expected, feel free to skip ahead — come back to these
+steps whenever you hit an error.</p>
+</div>
+<h2 class="step" id="step-10-read-error-messages">Step 10: Read Error Messages<a class="headerlink" href="#step-10-read-error-messages" title="Permanent link">¶</a></h2>
+<div class="sec sec--goal">
+<h3 id="goal">Goal<a class="headerlink" href="#goal" title="Permanent link">¶</a></h3>
 <p>Understand the problem before asking AI to fix it.</p>
-<h3 id="why-this-matters">Why This Matters<a class="headerlink" href="#why-this-matters" title="Permanent link">&para;</a></h3>
+</div>
+<div class="sec sec--why">
+<h3 id="why-this-matters">Why This Matters<a class="headerlink" href="#why-this-matters" title="Permanent link">¶</a></h3>
 <p>Error messages are clues. If you copy the full error, the AI can give a more
 accurate solution.</p>
-<h3 id="instructions">Instructions<a class="headerlink" href="#instructions" title="Permanent link">&para;</a></h3>
+</div>
+<div class="sec sec--instructions">
+<h3 id="instructions">Instructions<a class="headerlink" href="#instructions" title="Permanent link">¶</a></h3>
 <ol>
 <li>Reproduce the problem once so you know exactly what action causes it.</li>
 <li>Copy the first complete error message from the Console or terminal.</li>
@@ -1065,17 +1085,30 @@ accurate solution.</p>
 <li>Ask the AI to explain the error before asking for a fix.</li>
 <li>Request the smallest possible change and test it immediately.</li>
 </ol>
+<p>For example, at this step my app is not working — I add a task but nothing shows
+up. So I check the browser Console (see <a href="../part3/#step-8-test-frequently">Step 8</a>
+for how to open it) and find this error:</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../images/bug.png" data-desc-position="bottom"><img alt="The app not working, with the &quot;renderTask is not defined&quot; error shown in the browser Console" loading="lazy" src="../images/bug.png"></a></p>
+<p>I copy the full error message and send this prompt to the AI:</p>
 <div class="admonition quote">
 <p class="admonition-title">Prompt</p>
+<p>Uncaught ReferenceError: renderTask is not defined
+    <anonymous> file:///.../study-task-tracker/script.js:93</anonymous></p>
 <p>Here is the complete error message and the related code. Explain what the
 error means in simple language, identify the likely cause, and do not change
 the code yet.</p>
 </div>
-<p><img alt="Example error message, simple explanation, and focused fix request" loading="lazy" src="../images/read-error-message.png" /></p>
-<h3 id="expected-result">Expected Result<a class="headerlink" href="#expected-result" title="Permanent link">&para;</a></h3>
+<p>The AI explains the error in plain language and points to the likely cause,
+without changing the code yet:</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../images/bug-explaination.png" data-desc-position="bottom"><img alt="The AI explaining the &quot;renderTask is not defined&quot; error and its likely cause in Cursor" loading="lazy" src="../images/bug-explaination.png"></a></p>
+</div>
+<div class="sec sec--expected">
+<h3 id="expected-result">Expected Result<a class="headerlink" href="#expected-result" title="Permanent link">¶</a></h3>
 <p>You should understand which file and action caused the error before accepting a
 fix.</p>
-<h3 id="troubleshooting">Troubleshooting<a class="headerlink" href="#troubleshooting" title="Permanent link">&para;</a></h3>
+</div>
+<div class="sec sec--troubleshooting">
+<h3 id="troubleshooting">Troubleshooting<a class="headerlink" href="#troubleshooting" title="Permanent link">¶</a></h3>
 <ul>
 <li>If there are many errors, start with the first error because later errors may be
   caused by it.</li>
@@ -1084,14 +1117,20 @@ fix.</p>
 <li>If the proposed fix rewrites the project, reject it and request a smaller
   change.</li>
 </ul>
-<hr />
-<h2 id="step-11-write-better-debugging-prompts">Step 11: Write Better Debugging Prompts<a class="headerlink" href="#step-11-write-better-debugging-prompts" title="Permanent link">&para;</a></h2>
-<h3 id="goal_1">Goal<a class="headerlink" href="#goal_1" title="Permanent link">&para;</a></h3>
+</div>
+<hr>
+<h2 class="step" id="step-11-write-better-debugging-prompts">Step 11: Write Better Debugging Prompts<a class="headerlink" href="#step-11-write-better-debugging-prompts" title="Permanent link">¶</a></h2>
+<div class="sec sec--goal">
+<h3 id="goal_1">Goal<a class="headerlink" href="#goal_1" title="Permanent link">¶</a></h3>
 <p>Ask for help in a clear way when something breaks.</p>
-<h3 id="why-this-matters_1">Why This Matters<a class="headerlink" href="#why-this-matters_1" title="Permanent link">&para;</a></h3>
+</div>
+<div class="sec sec--why">
+<h3 id="why-this-matters_1">Why This Matters<a class="headerlink" href="#why-this-matters_1" title="Permanent link">¶</a></h3>
 <p>A vague prompt gives a vague answer. A clear debugging prompt helps the AI find
 the real problem faster.</p>
-<h3 id="instructions_1">Instructions<a class="headerlink" href="#instructions_1" title="Permanent link">&para;</a></h3>
+</div>
+<div class="sec sec--instructions">
+<h3 id="instructions_1">Instructions<a class="headerlink" href="#instructions_1" title="Permanent link">¶</a></h3>
 <div class="admonition failure">
 <p class="admonition-title">Bad prompt</p>
 <p>Fix my app.</p>
@@ -1112,25 +1151,34 @@ explain the cause and fix only the delete feature.</p>
 <li>The specific feature that is broken</li>
 <li>A request for the smallest possible fix</li>
 </ul>
-<p><img alt="Comparison of a vague debugging prompt and a focused prompt" loading="lazy" src="../images/debugging-prompt.png" /></p>
-<h3 id="expected-result_1">Expected Result<a class="headerlink" href="#expected-result_1" title="Permanent link">&para;</a></h3>
+</div>
+<div class="sec sec--expected">
+<h3 id="expected-result_1">Expected Result<a class="headerlink" href="#expected-result_1" title="Permanent link">¶</a></h3>
 <p>The AI should give a focused explanation and a small change that addresses the
 named problem.</p>
-<h3 id="troubleshooting_1">Troubleshooting<a class="headerlink" href="#troubleshooting_1" title="Permanent link">&para;</a></h3>
+</div>
+<div class="sec sec--troubleshooting">
+<h3 id="troubleshooting_1">Troubleshooting<a class="headerlink" href="#troubleshooting_1" title="Permanent link">¶</a></h3>
 <ul>
 <li>If the AI gives a large rewrite, ask it to preserve working features and change
   only the broken function.</li>
 <li>If the fix creates a new problem, return to the last working Git commit and
   provide a more specific prompt.</li>
 </ul>
-<hr />
-<h2 id="step-12-recover-when-ai-gets-stuck">Step 12: Recover When AI Gets Stuck<a class="headerlink" href="#step-12-recover-when-ai-gets-stuck" title="Permanent link">&para;</a></h2>
-<h3 id="goal_2">Goal<a class="headerlink" href="#goal_2" title="Permanent link">&para;</a></h3>
+</div>
+<hr>
+<h2 class="step" id="step-12-recover-when-ai-gets-stuck">Step 12: Recover When AI Gets Stuck<a class="headerlink" href="#step-12-recover-when-ai-gets-stuck" title="Permanent link">¶</a></h2>
+<div class="sec sec--goal">
+<h3 id="goal_2">Goal<a class="headerlink" href="#goal_2" title="Permanent link">¶</a></h3>
 <p>Restart the conversation when the AI becomes confused.</p>
-<h3 id="why-this-matters_2">Why This Matters<a class="headerlink" href="#why-this-matters_2" title="Permanent link">&para;</a></h3>
+</div>
+<div class="sec sec--why">
+<h3 id="why-this-matters_2">Why This Matters<a class="headerlink" href="#why-this-matters_2" title="Permanent link">¶</a></h3>
 <p>Long chats can cause the AI to lose track of the project. Starting fresh can make
 the AI more accurate.</p>
-<h3 id="instructions_2">Instructions<a class="headerlink" href="#instructions_2" title="Permanent link">&para;</a></h3>
+</div>
+<div class="sec sec--instructions">
+<h3 id="instructions_2">Instructions<a class="headerlink" href="#instructions_2" title="Permanent link">¶</a></h3>
 <p>Start a new chat and provide a short summary of the current project, the working
 features, the exact problem, and the files related to that problem. Do not paste
 the entire project unless it is necessary.</p>
@@ -1143,15 +1191,20 @@ completed after refreshing the page. Review only index.html and script.js,
 explain the cause, and suggest the smallest fix.</p>
 </div>
 <p>If needed, restore a previous Git commit.</p>
-<p><img alt="Example project summary for restarting an AI conversation" loading="lazy" src="../images/recover-fresh-chat.png" /></p>
-<h3 id="expected-result_2">Expected Result<a class="headerlink" href="#expected-result_2" title="Permanent link">&para;</a></h3>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../images/recover-fresh-chat.png" data-desc-position="bottom"><img alt="Example project summary for restarting an AI conversation" loading="lazy" src="../images/recover-fresh-chat.png"></a></p>
+</div>
+<div class="sec sec--expected">
+<h3 id="expected-result_2">Expected Result<a class="headerlink" href="#expected-result_2" title="Permanent link">¶</a></h3>
 <p>The AI should understand the current project state and provide a focused response
 without repeating earlier failed approaches.</p>
-<h3 id="troubleshooting_2">Troubleshooting<a class="headerlink" href="#troubleshooting_2" title="Permanent link">&para;</a></h3>
+</div>
+<div class="sec sec--troubleshooting">
+<h3 id="troubleshooting_2">Troubleshooting<a class="headerlink" href="#troubleshooting_2" title="Permanent link">¶</a></h3>
 <ul>
 <li>If the AI still gives confusing answers, simplify your question.</li>
 <li>If the app is badly broken, return to the last saved working version.</li>
 </ul>
+</div>
 
 
 
@@ -1172,9 +1225,9 @@ without repeating earlier failed approaches.</p>
 <script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
         </div>
         
-          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden="">
   
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"></path></svg>
   Back to top
 </button>
         
@@ -1184,13 +1237,13 @@ without repeating earlier failed approaches.</p>
   
     
       
-      <nav class="md-footer__inner md-grid" aria-label="Footer" >
+      <nav class="md-footer__inner md-grid" aria-label="Footer">
         
           
           <a href="../part3/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Part 3: Building the Application">
             <div class="md-footer__button md-icon">
               
-              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"></path></svg>
             </div>
             <div class="md-footer__title">
               <span class="md-footer__direction">
@@ -1215,7 +1268,7 @@ without repeating earlier failed approaches.</p>
             </div>
             <div class="md-footer__button md-icon">
               
-              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"></path></svg>
             </div>
           </a>
         
@@ -1255,5 +1308,7 @@ without repeating earlier failed approaches.</p>
         <script src="../javascripts/cover.js"></script>
       
     
-  </body>
-</html>
+  
+<script id="init-glightbox">const lightbox = GLightbox({"touchNavigation": true, "loop": false, "zoomable": true, "draggable": true, "openEffect": "zoom", "closeEffect": "zoom", "slideEffect": "slide"});
+document$.subscribe(()=>{ lightbox.reload(); });
+</script></body></html>
