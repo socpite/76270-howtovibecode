@@ -2,13 +2,23 @@
 
 ## Step 13: Refactor { .step }
 
+<div class="sec sec--goal" markdown>
+
 ### Goal
 
 Clean up the code without changing how the app works.
 
+</div>
+
+<div class="sec sec--why" markdown>
+
 ### Why This Matters
 
 Refactoring makes the code easier to read, fix, and improve later.
+
+</div>
+
+<div class="sec sec--instructions" markdown>
 
 ### Instructions
 
@@ -27,26 +37,46 @@ Possible improvements include:
 
 ![Example of a small refactor that improves names and readability without changing behavior](images/refactor.png){ loading=lazy }
 
+</div>
+
+<div class="sec sec--expected" markdown>
+
 ### Expected Result
 
 The app should work the same way, but the code should be cleaner.
+
+</div>
+
+<div class="sec sec--troubleshooting" markdown>
 
 ### Troubleshooting
 
 - If the AI changes the app behavior, ask it to undo that part.
 - If the new code is harder to understand, keep the simpler version.
 
+</div>
+
 ---
 
-## Step 14: Add Tests { .step }
+## Step 14: Test Your App with a Checklist { .step }
+
+<div class="sec sec--goal" markdown>
 
 ### Goal
 
 Check that the main features work correctly.
 
+</div>
+
+<div class="sec sec--why" markdown>
+
 ### Why This Matters
 
 Testing helps confirm that your app still works after changes.
+
+</div>
+
+<div class="sec sec--instructions" markdown>
 
 ### Instructions
 
@@ -68,12 +98,20 @@ Your checklist can include:
 Run every test and record **Pass** or **Fix**. When a test fails, fix that one
 problem and then repeat the full checklist.
 
-![Example manual testing checklist with expected results and status](images/testing-checklist.png){ loading=lazy }
+![The AI-generated manual testing checklist for the Study Task Tracker, with steps and expected results](images/test-checklist.png){ loading=lazy }
+
+</div>
+
+<div class="sec sec--expected" markdown>
 
 ### Expected Result
 
 You should have a completed checklist showing that all required features work
 together.
+
+</div>
+
+<div class="sec sec--troubleshooting" markdown>
 
 ### Troubleshooting
 
@@ -82,18 +120,30 @@ together.
   result and actual result are different.
 - After a fix, rerun the failed test and the earlier tests.
 
+</div>
+
 ---
 
 ## Step 15: Improve the User Experience { .step }
+
+<div class="sec sec--goal" markdown>
 
 ### Goal
 
 Make the app easier and nicer to use.
 
+</div>
+
+<div class="sec sec--why" markdown>
+
 ### Why This Matters
 
 A working app is good, but a clear and comfortable app is better. Users should
 understand what to do without confusion.
+
+</div>
+
+<div class="sec sec--instructions" markdown>
 
 ### Instructions
 
@@ -115,12 +165,29 @@ Ask the AI:
     Tracker. Keep the design simple, preserve all working features, and explain
     each improvement before changing the code.
 
-![Example mobile layout with readable controls and touch-friendly buttons](images/mobile-ux.png){ loading=lazy }
+The AI suggests a numbered list of improvements and explains why each one helps:
+
+![The AI suggesting user experience improvements, such as an empty-state message and a task count summary](images/improvement-suggestions.png){ loading=lazy }
+
+Pick the improvements you want and ask the AI to implement only those. For
+example, ask it to apply improvements 1, 2, and 3:
+
+![The AI implementing the selected improvements one at a time in Cursor](images/implement-123.png){ loading=lazy }
+
+</div>
+
+<div class="sec sec--expected" markdown>
 
 ### Expected Result
 
 The app should be easy to understand, readable at different screen sizes, and
 simple to use without instructions.
+
+![The improved Study Task Tracker with a subtitle and a task count summary above the list](images/improvement-result.png){ loading=lazy }
+
+</div>
+
+<div class="sec sec--troubleshooting" markdown>
 
 ### Troubleshooting
 
@@ -130,3 +197,5 @@ simple to use without instructions.
   AI to adjust only the responsive CSS.
 - If text is difficult to read, improve contrast and font size before adding more
   design effects.
+
+</div>

@@ -36,6 +36,10 @@ extra_css:
 extra_javascript:
   - javascripts/cover.js
 
+plugins:
+  - search
+  - glightbox
+
 markdown_extensions:
   - admonition
   - pymdownx.details

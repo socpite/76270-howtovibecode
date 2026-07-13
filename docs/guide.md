@@ -8,15 +8,15 @@
 
 ## Introduction
 
-AI is changing the way people build software, but it is not making traditional
-coding disappear immediately. Tools such as ChatGPT, Claude, Cursor, and GitHub
+AI is changing the way people build software, but it is not replacing
+traditional coding. Tools such as ChatGPT, Claude, Cursor, and GitHub
 Copilot allow people to describe what they want in plain English (a *prompt*) and
 get working code in return. AI researcher Andrej Karpathy introduced
 "vibe coding" in February 2025 to describe this conversational style of
 development, where a person prompts, gets an output, and iterates based on how
 closely the AI's response matches their target.
 
-Vibecoding can feel magical. A person can begin with a rough idea for an app or
+Vibe coding can feel magical. A person can begin with a rough idea for an app or
 website and produce a working prototype much faster than they could by writing
 everything from scratch. For example, someone could type, *"Build a personal
 budget tracker that lets me enter income and expenses, shows my remaining
@@ -30,7 +30,7 @@ when the prompt isn't clear. These tools can support rapid prototyping and build
 confidence, but the resulting code may still be error-prone, and you might not
 receive what you prompted and expected.
 
-So, this manual teaches a more controlled and responsible way to vibecode. We
+So, this manual teaches a more controlled and responsible way to vibe code. We
 won't ask AI to create an entire application in one prompt. Instead, you will:
 
 - write a project brief and learn to define a clear goal,
@@ -57,14 +57,16 @@ won't ask AI to create an entire application in one prompt. Instead, you will:
 
 ## How the steps are organized
 
-Every step in this manual follows the same pattern:
+Every step in this manual follows the same pattern. Each section has its own
+**color** so you can spot it quickly as you scroll through a step — use the colors
+as navigation cues while you work.
 
-| Section | What it tells you |
-| --- | --- |
-| **Goal** | What you should achieve in the step |
-| **Why This Matters** | The reason the step is worth doing |
-| **Instructions** | What you need to do |
-| **Expected Result** | How to know the step worked |
-| **Troubleshooting** | Common problems and simple fixes |
+<div class="section-legend" markdown>
+<p class="goal"><strong>Goal</strong> — what you should achieve in the step</p>
+<p class="why"><strong>Why This Matters</strong> — the reason the step is worth doing</p>
+<p class="instructions"><strong>Instructions</strong> — what you need to do</p>
+<p><strong>Expected Result</strong> — how to know the step worked</p>
+<p class="troubleshooting"><strong>Troubleshooting</strong> — common problems and simple fixes</p>
+</div>
 
 Ready? Start with [Materials &amp; Setup](materials.md).

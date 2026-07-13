@@ -2,14 +2,24 @@
 
 ## Step 3: Describe Your Application { .step }
 
+<div class="sec sec--goal" markdown>
+
 ### Goal
 
 Write a clear description before asking the AI to create the full project.
+
+</div>
+
+<div class="sec sec--why" markdown>
 
 ### Why This Matters
 
 AI gives better results when your instructions are clear. A short project
 description helps the AI understand what you want to build.
+
+</div>
+
+<div class="sec sec--instructions" markdown>
 
 ### Instructions
 
@@ -27,9 +37,17 @@ Write a simple description that includes:
     complete, deleting tasks, and saving tasks in the browser. A nice-to-have
     feature is filtering tasks by complete and incomplete.
 
+</div>
+
+<div class="sec sec--expected" markdown>
+
 ### Expected Result
 
 You should have one clear paragraph that explains your app.
+
+</div>
+
+<div class="sec sec--troubleshooting" markdown>
 
 ### Troubleshooting
 
@@ -37,18 +55,30 @@ You should have one clear paragraph that explains your app.
 - If you do not know how detailed to be, focus on what the user can do with the
   app.
 
+</div>
+
 ---
 
 ## Step 4: Ask AI to Create a Development Plan { .step }
+
+<div class="sec sec--goal" markdown>
 
 ### Goal
 
 Break the project into small steps.
 
+</div>
+
+<div class="sec sec--why" markdown>
+
 ### Why This Matters
 
 AI works better when it builds one part at a time. A development plan helps you
 avoid confusion and makes the project easier to test.
+
+</div>
+
+<div class="sec sec--instructions" markdown>
 
 ### Instructions
 
@@ -94,12 +124,22 @@ test one tiny piece at a time.
 
 ![Example of an AI-generated development plan organized into phases](images/ai-dev-checklist.png){ loading=lazy }
 
+</div>
+
+<div class="sec sec--expected" markdown>
+
 ### Expected Result
 
 You should have a development plan broken into small phases and tiny tasks that
 you can build one at a time.
 
+</div>
+
+<div class="sec sec--troubleshooting" markdown>
+
 ### Troubleshooting
 
 - If the AI gives large tasks, ask it to make them smaller.
 - If the AI skips an important feature, ask it to add that feature to the plan.
+
+</div>

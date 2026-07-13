@@ -31,19 +31,25 @@ of the project.
 ## Choose one tool lane
 
 Both routes produce the same three-file web project — pick whichever fits how you
-already work.
+already work. This manual uses **Cursor** for its step-by-step instructions and
+screenshots, so if you choose the browser-assistant lane, the ideas are the same
+but some buttons and menus will look different on your screen.
 
 ![Choose one tool lane: an integrated editor such as Cursor, or a browser assistant such as ChatGPT or Claude paired with VS Code](images/tool-lane.png){ loading=lazy }
 
 ## Create the project folder
 
 1. Create a folder named `study-task-tracker`.
-2. Inside it, create `index.html`, `style.css`, `script.js`, and `README.md`.
-3. Open the entire folder — not a single file — in your code editor.
-4. Create a separate `prompt-log.md` file to keep a record of your prompts.
+2. Open the entire folder — not a single file — in your code editor.
+3. Inside it, create one file now: `prompt-log.md`, where you will keep a record
+   of your prompts as you work.
+
+You do not need to create `index.html`, `style.css`, or `script.js` by hand — the
+AI will generate those code files for you later, in
+[Step 5](part3.md#step-5-create-the-initial-project).
 
 !!! check "Folder check"
-    Before continuing, confirm that `index.html`, `style.css`, `script.js`, and
-    `README.md` are visible in the editor sidebar.
+    Before continuing, confirm that the empty `study-task-tracker` folder is open
+    in your editor and that `prompt-log.md` is visible in the sidebar.
 
 Next: read the [Safety &amp; Disclaimer](disclaimer.md) before you start building.

@@ -17,5 +17,5 @@ Before submitting or sharing your project, confirm that you completed these item
 
 ---
 
-🎉 That's it — you've vibecoded a project from idea to a live website while
+🎉 That's it — you've vibe coded a project from idea to a live website while
 staying in control the whole way. Nice work!

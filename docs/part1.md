@@ -2,10 +2,16 @@
 
 ## Step 1: Choose a Small First Project { .step }
 
+<div class="sec sec--goal" markdown>
+
 ### Goal
 
 Choose a simple project that an AI coding assistant can help you build from start
 to finish.
+
+</div>
+
+<div class="sec sec--why" markdown>
 
 ### Why This Matters
 
@@ -21,10 +27,14 @@ finished. This project is simple, useful, and easy to test.
 Starting small helps you learn how to give better prompts, understand
 AI-generated code, fix mistakes, and finish something that works.
 
+</div>
+
+<div class="sec sec--instructions" markdown>
+
 ### Instructions
 
-For example, if you choose the Study Task Tracker as your first project, your app
-should allow users to:
+Throughout this manual you will build the **Study Task Tracker**, and every prompt
+and screenshot uses it as the running example. Your app will allow users to:
 
 - Add a study task
 - Mark a task as complete
@@ -36,10 +46,23 @@ should allow users to:
     I want to build a Study Task Tracker where students can add study tasks, mark
     them as complete, and delete tasks when they are finished.
 
+!!! tip "Want to build your own idea instead?"
+    You can follow along with a different small project, but you will then need to
+    adapt each example prompt to your own app. If in doubt, build the Study Task
+    Tracker first — you can always apply what you learn to your own idea afterward.
+
+</div>
+
+<div class="sec sec--expected" markdown>
+
 ### Expected Result
 
 By the end of this step, you should have one clear project idea and one sentence
 that explains what your app will do.
+
+</div>
+
+<div class="sec sec--troubleshooting" markdown>
 
 ### Troubleshooting
 
@@ -48,19 +71,31 @@ that explains what your app will do.
 - If you do not know what to build, use the Study Task Tracker because it is
   simple and useful for students.
 
+</div>
+
 ---
 
 ## Step 2: Set Up Your Development Environment { .step }
+
+<div class="sec sec--goal" markdown>
 
 ### Goal
 
 Install the tools needed to build your project with help from an AI coding
 assistant.
 
+</div>
+
+<div class="sec sec--why" markdown>
+
 ### Why This Matters
 
 Before you can build your app, you need the correct tools. These tools will help
 you write code, ask AI for help, test your app, and save your work.
+
+</div>
+
+<div class="sec sec--instructions" markdown>
 
 ### Instructions
 
@@ -100,11 +135,16 @@ Create a GitHub account at [github.com](https://github.com). GitHub lets you sto
 your project online and publish it later. Verify your email address so you can
 create repositories and publish the project later.
 
-#### Install Node.js
+#### Install Node.js (optional for this project)
 
-Install Node.js from [nodejs.org](https://nodejs.org). Choose the **LTS**
-(Long-Term Support) version because it is the safest option for beginners. Then
-open Cursor and sign in using your preferred AI provider.
+You will **not** need Node.js to build the Study Task Tracker — this project runs
+by opening an HTML file directly in your browser. Installing it now simply
+prepares your computer for more advanced projects later, so feel free to skip this
+step if you prefer.
+
+If you do install it, get Node.js from [nodejs.org](https://nodejs.org). Choose the
+**LTS** (Long-Term Support) version because it is the safest option for beginners.
+Then open Cursor and sign in using your preferred AI provider.
 
 ![Node.js download page with the Get Node.js button highlighted](images/node-download.png){ loading=lazy }
 
@@ -119,8 +159,11 @@ Both commands should display version numbers.
 
 #### Verify your installation
 
-Create a new folder called `study-task-tracker`. Open this folder in Cursor and
-select it as your workspace.
+Now run a quick throwaway test to confirm the AI can create files for you. (This
+"Hello World" page is only a check that everything is wired up — you will replace
+it with the real project in [Step 5](part3.md#step-5-create-the-initial-project).)
+
+Open your `study-task-tracker` folder in Cursor and select it as your workspace.
 
 ![Selecting the workspace in Cursor](images/cursor-select-workspace.png){ loading=lazy }
 
@@ -138,14 +181,23 @@ Cursor creates the `index.html` file and tells you how to open it.
 Follow the AI instructions to see the website. If it does not have any instructions, prompt it to do so:
 
 !!! quote "Prompt"
-    How do I see the website
+    How do I see the website?
+
+</div>
+
+<div class="sec sec--expected" markdown>
 
 ### Expected Result
 
 You should see a webpage that displays **Hello World**. You should also be able to
-run `git --version`, `node --version`, and `npm --version` without an error.
+run `git --version` without an error. If you installed Node.js, `node --version`
+and `npm --version` should show version numbers too.
 
 ![Browser showing the Hello World page](images/hello-world-page.png){ loading=lazy }
+
+</div>
+
+<div class="sec sec--troubleshooting" markdown>
 
 ### Troubleshooting
 
@@ -157,3 +209,5 @@ run `git --version`, `node --version`, and `npm --version` without an error.
   contains the saved HTML code.
 - If the project does not run, copy the exact error message and ask the AI to
   explain it in simple terms before requesting a fix.
+
+</div>
