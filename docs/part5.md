@@ -1,6 +1,6 @@
 # Part 5: Improve the Project
 
-## Step 13: Refactor
+## Step 13: Refactor { .step }
 
 ### Goal
 
@@ -38,7 +38,7 @@ The app should work the same way, but the code should be cleaner.
 
 ---
 
-## Step 14: Add Tests
+## Step 14: Add Tests { .step }
 
 ### Goal
 
@@ -84,7 +84,7 @@ together.
 
 ---
 
-## Step 15: Improve the User Experience
+## Step 15: Improve the User Experience { .step }
 
 ### Goal
 

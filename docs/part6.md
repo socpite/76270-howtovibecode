@@ -1,6 +1,6 @@
 # Part 6: Deploy Your Website
 
-## Step 16: Prepare for Deployment
+## Step 16: Prepare for Deployment { .step }
 
 ### Goal
 
@@ -41,7 +41,7 @@ repository before you publish it.
 
 ---
 
-## Step 17: Deploy
+## Step 17: Deploy { .step }
 
 ### Goal
 

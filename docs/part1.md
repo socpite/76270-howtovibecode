@@ -1,6 +1,6 @@
 # Part 1: Before You Start
 
-## Step 1: Choose a Small First Project
+## Step 1: Choose a Small First Project { .step }
 
 ### Goal
 
@@ -50,7 +50,7 @@ that explains what your app will do.
 
 ---
 
-## Step 2: Set Up Your Development Environment
+## Step 2: Set Up Your Development Environment { .step }
 
 ### Goal
 

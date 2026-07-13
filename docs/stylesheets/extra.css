@@ -1,0 +1,10 @@
+/* Make "Step N" headings stand out from the surrounding text */
+.md-typeset h2.step {
+  color: var(--md-primary-fg-color);
+  border-left: 0.35rem solid var(--md-primary-fg-color);
+  padding: 0.5rem 0.9rem;
+  background-color: rgba(63, 81, 181, 0.08);
+  border-radius: 0.25rem;
+  margin-top: 2.5em;
+  scroll-margin-top: 3rem;
+}

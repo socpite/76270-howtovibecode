@@ -1,6 +1,6 @@
 # Part 4: Debugging
 
-## Step 10: Read Error Messages
+## Step 10: Read Error Messages { .step }
 
 ### Goal
 
@@ -42,7 +42,7 @@ fix.
 
 ---
 
-## Step 11: Write Better Debugging Prompts
+## Step 11: Write Better Debugging Prompts { .step }
 
 ### Goal
 
@@ -89,7 +89,7 @@ named problem.
 
 ---
 
-## Step 12: Recover When AI Gets Stuck
+## Step 12: Recover When AI Gets Stuck { .step }
 
 ### Goal
 

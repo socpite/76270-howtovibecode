@@ -1,6 +1,6 @@
 # Part 2: Planning Your Project
 
-## Step 3: Describe Your Application
+## Step 3: Describe Your Application { .step }
 
 ### Goal
 
@@ -39,7 +39,7 @@ You should have one clear paragraph that explains your app.
 
 ---
 
-## Step 4: Ask AI to Create a Development Plan
+## Step 4: Ask AI to Create a Development Plan { .step }
 
 ### Goal
 
@@ -52,29 +52,52 @@ avoid confusion and makes the project easier to test.
 
 ### Instructions
 
-Ask the AI:
+Ask the AI. Include your project idea from Step 1 and the description you wrote
+in Step 3 so the AI has the full context:
 
 !!! quote "Prompt"
-    Break this Study Task Tracker project into the smallest possible development
-    tasks. Make the tasks beginner-friendly and list them in the correct order.
+    I want to build a **Study Task Tracker**. The purpose of this app is to help
+    students organize their study tasks. The target users are students who want a
+    simple way to track homework, revision, and assignments. The main features are
+    adding tasks, marking tasks as complete, deleting tasks, and saving tasks in
+    the browser. A nice-to-have feature is filtering tasks by complete and
+    incomplete.
 
-The AI should give you a checklist such as:
+    Break this project into the smallest possible development tasks. Make the
+    tasks beginner-friendly and list them in the correct order.
 
-- Create project files
-- Build the page layout
-- Add the task input box
-- Add the task list
-- Add task completion
-- Add delete button
-- Save tasks in the browser
-- Improve the design
-- Test the app
+The AI should give you a development plan organized into small phases, with each
+phase broken into tiny tasks. Your plan will look something like this:
 
-![Example of an AI-generated development checklist](images/ai-dev-checklist.png){ loading=lazy }
+- **Phase 1 — Project setup and static page:** create the folder and files, build
+  the HTML structure, add the input form and empty task list, link CSS and
+  JavaScript, and add basic styling.
+- **Phase 2 — Display tasks:** add one or two sample tasks in HTML and style a
+  single task item and the list layout.
+- **Phase 3 — Add tasks with JavaScript:** read the input, prevent empty tasks,
+  create a task in code, add it to the list, and clear the input.
+- **Phase 4 — Mark tasks as complete:** add a checkbox to each task and toggle a
+  "completed" style when it is checked.
+- **Phase 5 — Delete tasks:** add a delete button and remove the task from the
+  page and from your data.
+- **Phase 6 — Save tasks in the browser:** store and load the task list with
+  localStorage so tasks survive a refresh.
+- **Phase 7 — Polish and usability:** add labels, an empty-state message, hover
+  styles, and check the mobile layout.
+- **Phase 8 — Nice-to-have filter:** add All / Active / Completed filter buttons.
+- **Phase 9 — Final testing:** test adding, completing, deleting, persistence, and
+  filters.
+
+Your list may have more or fewer phases, and each phase may be split into many
+small numbered steps. That level of detail is good — it means you can build and
+test one tiny piece at a time.
+
+![Example of an AI-generated development plan organized into phases](images/ai-dev-checklist.png){ loading=lazy }
 
 ### Expected Result
 
-You should have a simple checklist of development tasks.
+You should have a development plan broken into small phases and tiny tasks that
+you can build one at a time.
 
 ### Troubleshooting
 

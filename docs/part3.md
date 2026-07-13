@@ -1,6 +1,6 @@
 # Part 3: Building the Application
 
-## Step 5: Create the Initial Project
+## Step 5: Create the Initial Project { .step }
 
 ### Goal
 
@@ -27,10 +27,12 @@ Before accepting the changes, review the files and check that the AI created:
 - `style.css`
 - `script.js`
 
+![Example folder structure and review checklist before accepting the initial files](images/initial-files-review.png){ loading=lazy }
+
 Open `index.html` and confirm that it links to `style.css` and `script.js`.
 Reject any unrelated framework or extra package unless you asked for it.
 
-![Example folder structure and review checklist before accepting the initial files](images/initial-files-review.png){ loading=lazy }
+![The index.html file opened in Cursor, showing the page heading and the links to style.css and script.js](images/initial-files-opened.png){ loading=lazy }
 
 ### Expected Result
 
@@ -48,7 +50,7 @@ open in the browser without an error.
 
 ---
 
-## Step 6: Build One Feature at a Time
+## Step 6: Build One Feature at a Time { .step }
 
 ### Goal
 
@@ -106,7 +108,7 @@ tasks should be addable, completable, deletable, and saved after a refresh.
 
 ---
 
-## Step 7: Review AI Changes
+## Step 7: Review AI Changes { .step }
 
 ### Goal
 
@@ -146,7 +148,7 @@ You should understand the main purpose of the AI-generated code.
 
 ---
 
-## Step 8: Test Frequently
+## Step 8: Test Frequently { .step }
 
 ### Goal
 
@@ -190,7 +192,7 @@ should still work.
 
 ---
 
-## Step 9: Save Progress with Git
+## Step 9: Save Progress with Git { .step }
 
 ### Goal
 
